@@ -73,7 +73,71 @@ Le but est de les encourager à se chercher un stage d'été et aussi à commenc
 
 Le plus gros du travail se fait ici, on va dire dans le 80%. Il s'agit de trouver un stage par étudiant. On appelle ça l'assignation.
 
-## 
+## Début septembre rencontre étudiants
+
+On rencontre les étudiants essentiellement pour leur dire de faire leur CV
+
+## Début septembre recherche d'offres
+
+1. On contacte par courriel toutes les entreprises qui ont pris des stagiaires l'an dernier
+2. On annonce sur LinkedIn qu'on cherche des offres de stages
+3. On demande aux collègues du département de diffuser le post Linkedin et de contacter leurs réseaux
+
+## Début octobre
+
+1. RENCONTRE des top 3. 
+  - On explique aux étudiants que 20 candidats sur une offre c'est 19 déçus. 
+  - Aussi qu'il faut éviter les entreprises avec 0 candidats.
+  - Il y a une présentation dans le Teams
+2. On leur donne 24 heures pour faire les lettres de présentation
+3. On envoie les candidatures
+4. Dans la suite, on aide pour la planification des entrevues
+
+## Fin octobre
+
+On fait le point dans l'équipe de coordination pour voir où on est rendus.
+
+Pistes potentielles pour aller chercher des stages pour la suite:
+- Annoncer les stages comme principalement non rémunérés
+- Contacter les entreprises des années A-2 A-3
+- Contacter les anciens étudiants à nouveau
+- Contacter par courriel tous les CIUSSS
+- Contacter par courriel tous les Villes
+- Profs proposent des projets non rémunérés
+- DISTI pour stages locaux
+- Chercher OSBL
+- Contacter les autres CEGEP pour voir s'il leur reste des offres
+- Redemander aux collègues de solliciter leur réseau avec message suivant:
+```
+TODO
+```
+
+## Décembre
+
+Quand on a des offres, a priori on envoie toutes les candidatures restantes sauf s'ils ont une bonne raison:
+- je n'ai pas de voiture pour me rendre
+- etc.
+
+
+## Quand une entreprise nous demande de collecter les dispos des étudiants pour les entrevues
+
+On demande sur Teams aux étudiants de nous donner leurs disponibilités pour la semaine qui suit ou les 2 semaines qui suivent dans le format suivant:
+```
+Je suis disponible
+
+mercredi 11 octobre :     Aucune dispo
+jeudi 12 :                         de 9h à 11h
+vendredi 13                     Aucune dispo
+lundi 16 octobre            9h à 10h puis 17h à 19h
+mardi 17                          ....
+mercredi 18                    ....
+jeudi 19                           ....
+vendredi 20                    ....
+
+Pour une entrevue en présence, il me faudra XX minutes pour me rendre.
+```
+
+
 
 # Hiver du stage
 
