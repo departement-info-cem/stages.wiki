@@ -26,10 +26,10 @@ COURRIEL:
 Bonjour M. XXX,
  
 Je vous contacte concernant un stage potentiel en informatique pour YYY. Nous avons besoin de valider quelques informations pour confirmer que le stage est admissible dans le cadre de notre programme :
-- Une description rapide du mandat / tâches que YYY réalisera dans le stage
-- Votre accord pour les dates de stage qui vont du 4 mars 2024 au 10 mai 2024 (au minimum)
-- Est-ce qu’il sera supervisé par un employé qualifié en informatique (formation ou expérience de travail)?
-- Est-ce que votre entreprise possède un bureau physique dans le grand Montréal?
+1 Une description rapide du mandat / tâches que YYY réalisera dans le stage
+2 Votre accord pour les dates de stage qui vont du 4 mars 2024 au 10 mai 2024 (au minimum)
+3 Est-ce qu’il sera supervisé par un employé qualifié en informatique (formation ou expérience de travail)?
+4 Est-ce que votre entreprise possède un bureau physique dans le grand Montréal?
  
 Merci d’avance pour vos réponses,
  
@@ -59,11 +59,19 @@ Joris pour les stages
 
 ## Constitution de la liste de stagiaires potentiels
 
-Un des coordonateur
+Un des coordo doit prendre contact avec l'API responsable du programme (Chantal Beaudouin) pour constituer la liste des stagiaires potentiels. 
+
+On la met dans un fichier Excel dans le dossier de la cohorte dans le Teams des stages
 
 ## Rencontre avec les étudiants
 
+Nous rencontrons les étudiants en général après les examens de fin mai et avant les vacances.
+
+Le but est de les encourager à se chercher un stage d'été et aussi à commencer à discuter avec leurs proches pour annoncer qu'ils chercheront un stage pour l'hiver.
+
 # Automne précédent le stage
+
+Le plus gros du travail se fait ici, on va dire dans le 80%. Il s'agit de trouver un stage par étudiant. On appelle ça l'assignation.
 
 ## 
 
