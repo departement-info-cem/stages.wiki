@@ -26,10 +26,10 @@ COURRIEL:
 Bonjour M. XXX,
  
 Je vous contacte concernant un stage potentiel en informatique pour YYY. Nous avons besoin de valider quelques informations pour confirmer que le stage est admissible dans le cadre de notre programme :
-1 Une description rapide du mandat / tâches que YYY réalisera dans le stage
-2 Votre accord pour les dates de stage qui vont du 4 mars 2024 au 10 mai 2024 (au minimum)
-3 Est-ce qu’il sera supervisé par un employé qualifié en informatique (formation ou expérience de travail)?
-4 Est-ce que votre entreprise possède un bureau physique dans le grand Montréal?
+* Une description rapide du mandat / tâches que YYY réalisera dans le stage
+* Votre accord pour les dates de stage qui vont du 4 mars 2024 au 10 mai 2024 (au minimum)
+* Est-ce qu’il sera supervisé par un employé qualifié en informatique (formation ou expérience de travail)?
+* Est-ce que votre entreprise possède un bureau physique dans le grand Montréal?
  
 Merci d’avance pour vos réponses,
  
@@ -41,6 +41,7 @@ Joris Deguet
 4. Quand on obtient les réponses:
   - si toutes les réponses sont ok, 
     - on note autostage confirmée
+    - on attend jusque janvier pour la convention
     - on répond à l'entreprise
 ```
 Bonjour,
@@ -53,7 +54,6 @@ Merci,
 
 Joris pour les stages
 ```
-    - on attend jusque janvier pour la convention
 
 # Hiver précédent le stage
 
