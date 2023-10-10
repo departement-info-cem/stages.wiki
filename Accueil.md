@@ -79,4 +79,15 @@ Le plus gros du travail se fait ici, on va dire dans le 80%. Il s'agit de trouve
 
 ## Préparation des conventions de stage
 
-## 
+1. Nous envoyons un formulaire Google Forms avec les questions pour chacune des informations de la convention de stage
+2. Relancer toutes les semaines quand les infos n'arrivent pas [script convention](https://github.com/departement-info-cem/scripts-stages/blob/main/gen-convention.py)
+3. Un script Python permet de générer les documents Word automatiquement avec les signatures du coordonnateur et du directeur adjoint
+4. Nous faisons signer les conventions par les étudiants par message sur Teams
+5. On envoie les conventions aux entreprises
+6. Relance jusqu'à obtenir les signatures
+
+## Préparation des dossiers de suivi de stages
+
+1. Préparation des dossiers avec le [script dossiers](https://github.com/departement-info-cem/scripts-stages/blob/main/gen-folder.py)
+2. On les dépose dans le bon dossier sur Teams
+3. On partage avec
