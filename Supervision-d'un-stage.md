@@ -2,14 +2,78 @@ Le but de cette page est de servir de référence pour les tâches à réaliser 
 
 # Répartition des stagiaires (Janvier)
 
+
+
 # Prise de contact avec le stagiaire et l'entreprise (mi-février)
+
+```
+Bonjour XXX,
+
+Je m'appelle YYY et je suis le professeur responsable de la supervision de ton stage chez ZZZ.
+
+Ton stage commence dans 2 semaines et il est important que tu prennes contact avec ton superviseur en entreprise pour avoir les infos suivantes:
+- Quand est-ce que ton stage commence? Quel jour et quelle heure?
+- Est-ce que le matériel sera fourni? Si oui comment es-tu sensé le récupérer?
+- Est-ce que tu dois te présenter en chair et en os? Si oui où? et si c'est à distance sur quelle plateforme tu dois te connecter?
+
+C'est important que tu prennes contact avec l'entreprise. Si tu n'arrives pas à les rejoindre, qu'ils ne te répondent pas dans des délais raisonnables (2-3 jours ouvrables) ou si tu as des doutes sur la formulation de ton courriel, n'hésite pas à me demander.
+
+YYY
+
+```
+
+
+Prise de contact avec l'entreprise
+
+```
+Bonjour ZZZ,
+
+Je m'appelle YYY et je suis le professeur qui va superviser le stage de XXX. Vous pouvez me contacter à ce courriel si vous avez des questions en tout temps.
+
+Je vous contacterai :
+* à la fin de la deuxième semaine de stage pour discuter avec vous de l'intégration du stagiaire à ce point
+* à la semaine 8 ou 9, nous aurons une visite de stage
+
+Nous vous remercions de l'intérêt que vous portez à nos étudiants.
+
+Merci,
+
+YYY
+
+```
 
 # Début du stage (début mars ou plus tard)
 On doit communiquer avec l'étudiant dans les premier jour du stage pour l'encourager et aussi planifier les rencontres hebdomadaires
 
 ```
-Courriel prise de contact
+Bonjour XXX,
+
+Tu commences ton stage aujourd'hui. J'espère que tout va bien se passer. Je te rappelle que si quelque chose ne va pas, je suis ici pour t'aider dans tes communications avec l'entreprise.
+
+Il faut aussi que tu me reviennes avec des possibilités d'horaire pour l'appel de suivi hebdomadaire. Essaie de choisir un moment de 15 minutes où tu n'auras le plus souvent pas de rencontre / réunion dans l'entreprise.
+
+Bonne journée et bon début de stage,
+
+YYY
+
 ```
+
+# Appels hebdomadaires
+
+Chaque appel hebdomadaire se fera sur Teams ou une plateforme équivalente si Teams est impossible dans l'entreprise. On doit : 
+- indiquer la date et l'heure dans le fichier de suivi
+- discuter des activités de la semaine
+- demander à l'étudiant s'il a rencontré des problèmes de tout genre
+- discuter des éléments qui sont explicitement mentionnés dans le document de suivi
+
+Si un problème a été mentionné et qu'on ne sait pas comment l'adresser, on en parlera au comité de cours via Teams
+
+Dans le cas d'un problème de harcèlement ou d'agressions sexuelles, il faudra en référer directement aux ressources humaines car ils ont un protocole à appliquer dans ces cas là. Le comité de cours peut être notifié du problème tant qu'on ne mentionne pas de détails (noms, nature des accusations etc.)
+
+# Visite de stage
+
+La visite de stage doit se passer en fin de stage, si possible la semaine 8 9 ou 10.
+
 
 
 # Cas particulier, stage tardif ou pas de stage
