@@ -2,6 +2,24 @@ Le but de cette page est de servir de référence pour les tâches à réaliser 
 
 # Répartition des stagiaires (Janvier)
 
+Les coordos organise une réunion pour que les profs superviseurs se répartissent les étudiants.
+
+NOUVEAUTE H2024 : La répartition se fera par Teams avec les choix des différents profs qui s'appliquent selon l'algo suivant:
+Principes:
+- on suit l'ordre d'ancienneté
+- on essaie d'avoir le plus possible les stagiaires d'une même entreprise avec le même superviseur
+- on veut éviter que quand un prof choisit une entreprise avec 4 stagiaires, il puisse rechoisir avant les autres
+
+Algo:
+Tant que tous les stagiaires ne sont pas attribués:
+- Pour chaque prof superviseur dans l'ordre d'ancienneté:
+  - Si le prof a tous ses stagiaires, continue
+  - Si le prof a plus de stagiaires attribués qu'un prof moins ancien, continue
+  - Le prof choisit une entreprise et prend les stagiaires qui y sont
+
+Les coordos feront une conversation Teams où on demandera tour à tour les choix de chaque prof. Tout le monde aura un lien pour voir l'attribution progresser.
+
+A la fin, il restera les étudiants qui n'ont pas encore de stage. Les profs qui se voient attribués les étudiants sans stage peuvent avoir à superviser un stage en été ou à l'automne.
 
 
 # Prise de contact avec le stagiaire et l'entreprise (mi-février)
