@@ -1,1 +1,5 @@
-Welcome to the stages wiki!
+Page d'accueil des stages
+
+[Coordos](Accueil)
+
+[Superviseurs](Supervision d'un stage)
