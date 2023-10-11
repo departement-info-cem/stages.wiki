@@ -154,4 +154,9 @@ Pour une entrevue en présence, il me faudra XX minutes pour me rendre.
 
 1. Préparation des dossiers avec le [script dossiers](https://github.com/departement-info-cem/scripts-stages/blob/main/gen-folder.py)
 2. On les dépose dans le bon dossier sur Teams
-3. On partage avec
+3. On partage avec l'étudiant. Tous les profs ont accès à tous les dossiers de suivi, c'est plus simple et ça facilite les éventuels remplacements.
+4. Dans chaque dossier, on déposera la convention de stage signée pour que le superviseur y ait accès.
+
+
+
+
