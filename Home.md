@@ -2,4 +2,4 @@ Page d'accueil des stages
 
 [Coordos](Accueil)
 
-[Superviseurs](Supervision d'un stage)
+[Superviseurs](https://github.com/departement-info-cem/stages/wiki/Supervision-d'un-stage)
