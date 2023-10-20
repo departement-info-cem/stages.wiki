@@ -93,6 +93,27 @@ On rencontre les étudiants essentiellement pour leur dire de faire leur CV
 3. On envoie les candidatures
 4. Dans la suite, on aide pour la planification des entrevues
 
+Courriel pour envoyer les candidatures:
+- titre : **CEGEP Edouard Montpetit : Candidatures pour un stage**
+- pièces jointes : un PDF par étudiant "Nom-Prenom.pdf" avec le CV et potentiellement CV et/ou relevé de notes
+- envoi depuis la boite stages-info 
+```
+Bonjour,
+                                                                                                                                                             
+Les étudiants ont fait leurs choix et voici les dossiers des candidats.
+ 
+Nous apprécions quand vous pouvez nous indiquer rapidement si vous pensez rencontrer le candidat en entrevue ou pas.
+ 
+Pour les entrevues, vous pouvez soit les planifier directement ou si vous le préférez, je peux planifier un appel avec vous et collecter les disponibilités des étudiants.
+ 
+Nous vous rappelons également que les étudiants candidatent dans plusieurs entreprises. Il se peut donc qu’un étudiant attende le résultat d’une autre entrevue pour accepter un stage.
+ 
+Merci de votre précieuse collaboration et de l’intérêt que vous portez à nos finissants.
+ 
+Joris Deguet
+Responsable des stages en informatique
+```
+
 ## Fin octobre
 
 On fait le point dans l'équipe de coordination pour voir où on est rendus.
