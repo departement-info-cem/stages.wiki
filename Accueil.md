@@ -55,6 +55,19 @@ Merci,
 Joris pour les stages
 ```
 
+## Une entreprise nous annonce qu'ils ont sélectionnés un étudiant
+
+1. On répond merci du suivi
+2. On écrit à l'étudiant sur Teams:
+```
+Bonjour, l'entreprise XXX m'a annoncé qu'ils souhaitent te prendre en stage.
+Est-ce que tu acceptes le stage?
+
+Pour ton information, dès qu'un étudiant obtient un oui nous arrêtons de chercher pour lui. Tu peux attendre une autre réponse si tu le souhaites, tu peux aller aux entrevues déjà planifiées et nous t'aiderons si tu as des questions sur comment l'annoncer à XXX. Cependant nous ne ferons plus d'autres démarches pour ton dossier.
+```
+
+Si c'est confirmé, l'indiquer dans le fichier de suivi des étudiants.
+
 # Hiver précédent le stage
 
 ## Constitution de la liste de stagiaires potentiels
