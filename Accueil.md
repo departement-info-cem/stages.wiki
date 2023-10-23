@@ -15,6 +15,29 @@ Si une entreprise nous contacte, nous allons :
   - si on est dans la bonne période, prendre leur offre de stage et la communiquer aux étudiants
 2. noter le nom de leur entreprise dans le fichier entreprise de la campagne de stage actuelle
 
+```
+TITRE: Possibilité de stage Collège Edouard Montpetit
+
+Bonjour M. XXX,
+ 
+Je suis le responsable des stages (avec mon collègue Vincent Drolet) au collège Edouard Montpetit. 
+ 
+Nous avons actuellement YY finissants en programmation et ZZ en réseautique / TI.
+ 
+Nous avons un site web avec les informations habituelles sur les stages :
+https://info.cegepmontpetit.ca/stages/entreprises
+ 
+Le formulaire pour envoyer votre offre est : https://forms.gle/vc9KWejCTd5h8Ea56
+ 
+Nous vous envoyons habituellement des candidatures 3-4 jours après avoir reçu l’offre.
+ 
+N’hésitez pas si vous avez des questions, nous pouvons planifier un appel / visio.
+ 
+Merci,
+ 
+Joris Deguet pour les stages
+```
+
 ## Un étudiant mentionne qu'il s'est trouvé un stage
 
 Si un étudiant mentionne qu'il s'est trouvé un stage:
