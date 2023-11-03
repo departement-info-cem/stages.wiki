@@ -11,6 +11,7 @@ Plan de match pour le mois de novembre des coordos.
 - stratégie entreprises
   - Vincent : Suivis entreprises en cours d'entrevue
   - Joris Toutes les entreprises H2022 et H2021, qu'on n'a pas déjà contactées
+  - Joris relance tout le rolodex sauf déjà fait
   - Joris anciens étudiants sur Linkedin **DONE**
   - Vincent : CIUSSS
   - Vincent : Centre de services scolaires
