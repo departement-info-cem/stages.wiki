@@ -4,8 +4,24 @@ Toujours mettre la dernière rencontre en haut de la pile
 
 Plan de match pour le mois de novembre des coordos.
 - stratégie collège:
-  - Courriel service placement
-  - Courriels directions
-- strategie entreprises
-- strategie étudiants
+  - Joris Courriel service placement ::: activer vos réseaux pour des offres en programmation et TI
+  - Joris puis les 2 : Courriel direction général ::: du a inversion des flux bcp de finissants, peu de plugs (conditionnel département et D.E. adjoint)
+  - Joris puis les 2 : Courriel direction études ::: même contenu
+  - Vincent : DISTI? des places
+- stratégie entreprises
+  - Vincent : Suivis entreprises en cours d'entrevue
+  - Joris Toutes les entreprises H2022 et H2021, qu'on n'a pas déjà contactées
+  - Joris anciens étudiants sur Linkedin **DONE**
+  - Vincent : CIUSSS
+  - Vincent : Centre de services scolaires
+  - Vincent : Villes
+- stratégie étudiants:
+  - Vincent : Rencontre pour ceux qui n'ont pas de stage
+  - Tour de tout le monde, prospect, as-tu contacté des entreprises et eu des retours
+  - Insister sur stages en TI possible en prog
+  - Insister sur emploi junior peut être validé en stage
+  - Insister sur date de stages 4 mars et après, peut même être stage été ou automne
+  - Insister sur si stage dans autre profil, tu peux continuer à chercher on fera une autre convention
+  - Insister sur tu as un stage non rémunéré, tu peux continuer à chercher on fera une autre convention
 - stratégie collègues / profs
+  - Joris Relancer projets internes avec exemple
