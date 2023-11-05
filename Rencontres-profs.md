@@ -4,9 +4,9 @@ Toujours mettre la dernière rencontre en haut de la pile
 
 Plan de match pour le mois de novembre des coordos.
 - stratégie collège:
-  - Joris Courriel service placement ::: activer vos réseaux pour des offres en programmation et TI
-  - Joris puis les 2 : Courriel direction général ::: du a inversion des flux bcp de finissants, peu de plugs (conditionnel département et D.E. adjoint)
-  - Joris puis les 2 : Courriel direction études ::: même contenu
+  - **PENDING** Joris Courriel service placement ::: activer vos réseaux pour des offres en programmation et TI
+  - **PENDING** Joris puis les 2 : Courriel direction général ::: du a inversion des flux bcp de finissants, peu de plugs (conditionnel département et D.E. adjoint)
+  - **PENDING** Joris puis les 2 : Courriel direction études ::: même contenu
   - Vincent : DISTI? des places
 - stratégie entreprises
   - Vincent : Suivis entreprises en cours d'entrevue
