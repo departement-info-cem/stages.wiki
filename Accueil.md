@@ -119,6 +119,36 @@ On rencontre les étudiants essentiellement pour leur dire de faire leur CV
 2. On annonce sur LinkedIn qu'on cherche des offres de stages
 3. On demande aux collègues du département de diffuser le post Linkedin et de contacter leurs réseaux
 
+Format court pour message LINKEDIN:
+```
+Bonjour,
+
+Nous cherchons actuellement des entreprises intéressées par des stagiaires ou employés junior pour nos finissants en DEC technique en informatique:
+https://info.cegepmontpetit.ca/stages/entreprises
+```
+
+
+```
+TITRE : Appel d'offres: stage finissant DEC informatique
+
+Bonjour,
+
+Nous cherchons actuellement des entreprises intéressées par des stagiaires ou employés junior pour nos finissants en DEC technique en informatique. Nous avons actuellement :
+•	XX finissants en programmation
+•	YY finissants en réseautique
+
+Nous avons un site web cette année pour les informations essentielles :
+https://info.cegepmontpetit.ca/stages/entreprises
+
+Si vous souhaitez prendre des stagiaires, n’hésitez pas à nous contacter ou à offrir directement ici :
+https://forms.gle/vc9KWejCTd5h8Ea56
+
+Nous vous reviendrons en une semaine maximum avec des candidats.
+
+Merci,
+
+```
+
 ## Début octobre
 
 1. RENCONTRE des top 3. 
