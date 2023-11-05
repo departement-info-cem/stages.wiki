@@ -127,7 +127,9 @@ Nous cherchons actuellement des entreprises intéressées par des stagiaires ou 
 https://info.cegepmontpetit.ca/stages/entreprises
 ```
 
-
+> [WARNING]
+> Bien penser à mettre les destinataires en CCI
+Format long pour courriel: 
 ```
 TITRE : Appel d'offres: stage finissant DEC informatique
 
