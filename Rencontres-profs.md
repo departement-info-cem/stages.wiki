@@ -99,4 +99,14 @@ Voici quelques exemples pour donner des idées.
 
 N'hésitez pas à nous en parler. Si vous avez souvent eu des idées de développement mais pas le temps de les mettre en oeuvre.
 
+C. Extension du projet des finissants
+
+Nous avons parfois utilisé la suite du projet des finissants pour faire un stage / presque stage aux étudiants non placés. En s'y prenant d'avance on pourrait peut-être planifier d'avance. Par exemple, on pourrait:
+- constituer des équipes de projet avec des étudiants n'ayant pas de stage pour qu'éventuellement ils puissent continuer en équipe
+- se renseigner pour savoir si on peut conserver le local / les équipements informatiques
+- assigner la supervision de stage de ces étudiants à des profs de projet pour "amortir" une certaine quantité d'encadrement pendant l'extension du projet.
+
+Ce ne sont que des suggestions mais ça permettrait sans doute d'avoir une solution d'assez grande envergure pour notre problème de placement.
+
+
 ```
