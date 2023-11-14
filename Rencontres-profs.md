@@ -7,9 +7,9 @@ Plan de match pour le mois de novembre des coordos.
   - **DONE** Joris Courriel service placement ::: activer vos réseaux pour des offres en programmation et TI
   - **PENDING** Joris puis les 2 : Courriel direction général ::: du a inversion des flux bcp de finissants, peu de plugs (conditionnel département et D.E. adjoint)
   - **DONE** Joris puis les 2 : Courriel direction études ::: même contenu
-  - **Courriel envoyé 2023-11-08** Vincent : DISTI? des places
+  - **DONE** Vincent : DISTI? des places
 - stratégie entreprises
-  - Vincent : Suivis entreprises en cours d'entrevue
+  - **DONE** Vincent : Suivis entreprises en cours d'entrevue
   - **DONE** Joris Toutes les entreprises H2022 
   - **DONE** Joris H2021, qu'on n'a pas déjà contactées. (le plupart par LinkedIn)
   - **DONE** Joris relance tout le rolodex sauf déjà fait 
