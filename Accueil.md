@@ -182,6 +182,26 @@ Joris Deguet
 Responsable des stages en informatique
 ```
 
+SI UN SEUL CANDIDAT
+
+```
+Bonjour,
+                                                                                                                                                             
+Vous trouverez ci-joint le dossier d'un candidat pour votre offre de stage
+ 
+Nous apprécions quand vous pouvez nous indiquer rapidement si vous pensez rencontrer le candidat en entrevue ou pas.
+ 
+Pour les entrevues, vous pouvez soit les planifier directement ou si vous le préférez, je peux planifier un appel avec vous et collecter les disponibilités.
+ 
+Nous vous rappelons également que les étudiants candidatent dans plusieurs entreprises. Il se peut donc qu’un étudiant attende le résultat d’une autre entrevue pour accepter un stage.
+ 
+Merci de votre précieuse collaboration et de l’intérêt que vous portez à nos finissants.
+ 
+Joris Deguet
+Responsable des stages en informatique
+```
+
+
 ## Fin octobre
 
 On fait le point dans l'équipe de coordination pour voir où on est rendus.
