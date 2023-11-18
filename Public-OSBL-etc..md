@@ -1,3 +1,5 @@
+==Voir le fichier Excel dans le Teams des stages==.
+
 # CIUSSS
 - CIUSSS du nord de ils de Montreal
 - CIUSSS de l'ouest 
@@ -5,7 +7,7 @@
 - CIUSSS centre sud
 - CIUSSS centre ouest
 
-# CSSDM. (source https://infogeo.education.gouv.qc.ca/public/Carte_Interactive/)
+# Centres de services scolaires (CSS)
 - CSS Montréal
 - CSS Marie Victorin
 - CSS Hautes Rivières
@@ -13,6 +15,7 @@
 - CSS des Patriotes
 - CSS Marguerite Bourgeoys
 - CSS de Laval
+- source https://infogeo.education.gouv.qc.ca/public/Carte_Interactive/)
 
 
 
