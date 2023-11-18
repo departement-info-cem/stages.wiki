@@ -14,9 +14,9 @@ Plan de match pour le mois de novembre des coordos.
   - **DONE** Joris H2021, qu'on n'a pas déjà contactées. (le plupart par LinkedIn)
   - **DONE** Joris relance tout le rolodex sauf déjà fait 
   - **DONE** Joris anciens étudiants sur Linkedin 
-  - Vincent : CIUSSS
-  - Vincent : Centre de services scolaires
-  - Vincent : Villes
+  - **DONE** Vincent : CIUSSS
+  - **DONE** Vincent : Centre de services scolaires
+  - **DONE** Vincent : Villes
 - stratégie étudiants :
   - **DONE** Vincent : Rencontre pour ceux qui n'ont pas de stage
   - **DONE** Tour de tout le monde, prospect, as-tu contacté des entreprises et eu des retours
