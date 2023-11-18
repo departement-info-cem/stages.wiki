@@ -1,4 +1,4 @@
-==Voir le fichier Excel dans le Teams des stages==.
+Voir le fichier Excel dans le Teams des stages
 
 # CIUSSS
 - CIUSSS du nord de ils de Montreal
