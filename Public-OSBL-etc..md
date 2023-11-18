@@ -22,6 +22,14 @@
 - Laval
 - Longueuil
 - Boucherville
+- Saint-Bruno
+- Sainte-Julie
+- Varennes
+- Beloeil
+- Saint-Hilaire
+- McMasterville
+- Chambly
+- Saint-Jean-sur-richelieu
 
 
 # OSBL
