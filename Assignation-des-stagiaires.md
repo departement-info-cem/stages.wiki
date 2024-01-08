@@ -1,0 +1,29 @@
+# Page pour décrire l'assignation des stagiaires
+
+- Collecter la version finale de la tâche avec les nombres de stagiaires par prof
+- Collecter la liste des étudiants avec l'entreprise en date du 8 janvier mettons.
+
+# Processus:
+
+Partir une conversation avec tous les profs de prog (pareil pour réseau) avec le processus.
+
+```
+Bonjour à tous,
+
+Cette année, nous essayons de réaliser l’assignation des stages sans réunion mais à travers Teams.
+
+Au lieu de vous convoquer tous, je vais donc vous écrire sur Teams tour à tour pour aller chercher vos choix de stagiaires.
+
+Je vais suivre les règles existantes :
+•	On choisit par ordre d’ancienneté.
+•	Chaque prof choisit une entreprise et obtient tous les stagiaires de cette entreprise
+•	Si on prof choisit une entreprise avec 3 stagiaires, cela occupe aussi ses choix au tour 2 puis 3, il ne choisira donc plus avant le tour 4.
+
+Je vais vous écrire sur Teams en vous envoyant l’état de la répartition. Vous pourrez ensuite poser des questions et faire votre choix suivant. Si je n’ai aucun retour après 48h, je sauterai votre tour. 
+
+Il y aura une autre réunion pour expliquer le processus de suivi en février.
+```
+
+- répondre aux questions, collecter le prochain choix
+- mettre à jour le fichier
+- écrire au suivant dans la liste
