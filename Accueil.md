@@ -252,7 +252,29 @@ Pour une entrevue en présence, il me faudra XX minutes pour me rendre.
 
 ## Préparation des conventions de stage
 
-1. Nous envoyons un formulaire Google Forms avec les questions pour chacune des informations de la convention de stage
+1. Nous envoyons un formulaire Google Forms avec les questions pour chacune des informations de la convention de stage. ATTENTION DE CHANGER LE LIEN POUR LE FORMULAIRE
+
+```
+Bonjour et bonne année,
+ 
+Vous avez choisi un de nos étudiants pour effectuer un stage chez vous. Nous vous en remercions.
+
+Nous rédigeons actuellement les conventions de stage pour votre stagiaire d’Edouard Montpetit, voici les étapes principales :
+1.	Nous collectons l’information auprès de vous avec le formulaire suivant : 
+•	Merci de remplir le formulaire pour chaque étudiant faisant son stage chez vous
+•	Si vous avez des questions, écrivez-nous à stages-info@cegepmontpetit.ca avant de remplir le formulaire
+•	https://forms.gle/QGxfCYqHjmyNywkY8
+2.	Nous produisons un document Word avec ces informations, la convention de stage
+3.	Les représentants du collège le signe (mon directeur et moi-même)
+4.	Nous obtenons l’accord et la signature de l’étudiant
+5.	Nous vous enverrons le document avec toutes les signatures mentionnées, qu’il vous faudra alors signer à votre tour et nous retourner.
+ 
+Merci de remplir rapidement le formulaire pour que nous puissions procéder,
+ 
+Joris Deguet pour la coordination de stages
+
+```
+
 2. Relancer toutes les semaines quand les infos n'arrivent pas [script convention](https://github.com/departement-info-cem/scripts-stages/blob/main/gen-convention.py)
 3. Un script Python permet de générer les documents Word automatiquement avec les signatures du coordonnateur et du directeur adjoint
 4. Nous faisons signer les conventions par les étudiants par message sur Teams
