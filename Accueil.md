@@ -294,4 +294,5 @@ Joris Deguet pour la coordination de stages
 + Compter le nombre d'étudiants + le nombre de profs
 + Écrire à reservation.locaux@cegepmontpetit.ca ou utiliser un billet DISTI pour réserver le MOEBIUS. On essaie d'alterner à chaque année qui a le MOEBIUS entre prog et réseau.
 + Locaux possibles (TBD----- MOEBIUS / B125 / D0601 / )
++ Faire le plan de cours
 
