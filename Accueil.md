@@ -289,8 +289,8 @@ Joris Deguet pour la coordination de stages
 4. Dans chaque dossier, on déposera la convention de stage signée pour que le superviseur y ait accès.
 
 ## Planification / calendrier - retour de stages
-Réserver la date pour le retour de stage. Généralement on prend la journée de l'EUL/EC en mai.
-Réserver les locaux pour le retour de stage. Généralement on sépare prog de réseau.
-+ Compter le nombre d'étudiants + le nombre de profs 
-+ Locaux possibles (TBD----- MOEBIUS / B125 / D0601 / )
++ Réserver la date pour le retour de stage. Généralement on prend la journée de l'EUL/EC en mai.
++ Réserver les locaux pour le retour de stage. Généralement on sépare prog de réseau.
+++ Compter le nombre d'étudiants + le nombre de profs 
+++ Locaux possibles (TBD----- MOEBIUS / B125 / D0601 / )
 
