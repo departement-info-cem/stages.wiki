@@ -278,6 +278,13 @@ Joris Deguet pour la coordination de stages
 2. Relancer toutes les semaines quand les infos n'arrivent pas [script convention](https://github.com/departement-info-cem/scripts-stages/blob/main/gen-convention.py)
 3. Un script Python permet de générer les documents Word automatiquement avec les signatures du coordonnateur et du directeur adjoint
 4. Nous faisons signer les conventions par les étudiants par message sur Teams
+```
+Bonjour bonjour,
+
+Voici ta convention de stage pour signature. Prends le temps de la lire et assure toi que les informations sont correctes. N'hésite pas à poser tes questions. Quand tout est beau, il faut que tu nous fournisses ta signature dans une image, soit en la scannant soit en la prenant en photo (assure toi d'avoir une luminosité intéressante et de mettre le morceau de papier bien plat).
+
+Quand tu nous envoies cette image, cela signifie que tu signes ta convention. Nous enverrons ensuite la convention pour la signature finale à l'entreprise. 
+```
 5. On envoie les conventions aux entreprises
 6. Relance jusqu'à obtenir les signatures
 
@@ -287,6 +294,10 @@ Joris Deguet pour la coordination de stages
 2. On les dépose dans le bon dossier sur Teams
 3. On partage avec l'étudiant. Tous les profs ont accès à tous les dossiers de suivi, c'est plus simple et ça facilite les éventuels remplacements.
 4. Dans chaque dossier, on déposera la convention de stage signée pour que le superviseur y ait accès.
+
+
+
+
 
 ## Planification / calendrier - retour de stages
 1. Déterminer la date pour le retour de stage. Généralement on prend la journée de l'EUL/EC en mai et envoyer une ivnitation Outlook au département. Tout les profs sont bienvenues, les superviseurs doivent être là.
