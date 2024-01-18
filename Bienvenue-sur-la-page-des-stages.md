@@ -1,0 +1,17 @@
+Pages utiles pour les superviseurs de stage:
+- Avant le stage
+- Pendant le stage
+- Après le stage
+
+Pages pour le(s) coordo(s)
+- Hiver d'avant : rencontre avec le futurs stagiaires
+- Automne : préparation des CV et dossiers
+- Automne : recherche des offres
+- Hiver : assignation stagiaires aux superviseurs
+- Hiver : production des conventions
+- Hiver : production des suivis
+- Hiver : planifier les retours de stage
+
+[Coordos](Accueil)
+
+[Superviseurs](https://github.com/departement-info-cem/stages/wiki/Supervision-d'un-stage)
