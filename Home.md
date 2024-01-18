@@ -1,7 +1,7 @@
 Pages utiles pour les superviseurs de stage:
-- Avant le stage
-- Pendant le stage
-- Après le stage
+- [Avant le stage](Superviseur-avant-le-stage)
+- [Pendant le stage](Superviseur-pendant-le-stage)
+- [Après le stage](Superviseur-apres-le-stage)
 
 Pages pour le(s) coordo(s)
 - Hiver d'avant : rencontre avec le futurs stagiaires
