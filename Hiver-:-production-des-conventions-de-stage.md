@@ -1,0 +1,55 @@
+Cette page explique les différentes étapes pour le prof coordo.
+
+# Pré-requis
+- avoir l'assignation des stagiaires aux profs superviseurs voir TODO:LIEN
+- avoir les contacts courriels pour chaque stagiaire placé
+
+# Résumé des étapes
+1. Envoi d'un formulaire pour collecter les info
+2. Collecte du CSV
+3. Production des conventions non signées
+4. Signature étudiant
+5. Signature entreprise
+6. Partage et archivage
+
+## Envoi du formulaire
+
+## Collecte du CSV
+
+Une fois par semaine, aller chercher le CSV sur le compte Google des stages 
+
+## Production des conventions
+
+1. Aller chercher la dernière version clonée du repo scripts-stage
+2. Mettre à jour les 2 gabarits de convention avec ou sans salaire: mettre à jour les dates 20XX et autres logos ...
+3. Rouler le script gen-convention.py
+4. Les conventions se retrouvent alors dans le dossier `conventions`
+
+## Signature étudiant
+
+Pour chaque étudiant:
+1. Partir une conversation Teams avec (pourrait être MIO)
+2. Texte à copier:
+```
+Bonjour bonjour,
+ 
+Voici ta convention de stage pour signature. Prends le temps de la lire et assure toi que les informations sont correctes. N'hésite pas à poser tes questions. Quand tout est beau, il faut que tu nous fournisses ta signature dans une image, soit en la scannant soit en la prenant en photo (assure toi d'avoir une luminosité intéressante et de mettre le morceau de papier bien plat).
+ 
+Quand tu nous envoies cette image, cela signifie que tu signes ta convention. Nous enverrons ensuite la convention pour la signature finale à l'entreprise.
+```
+3. Placer la convention signée dans un dossier sur le Teams > Supervision HXX > conventions-signées-etudiant
+4. Si tous les stagiaires de l'entreprise ont signé la convention, envoyer les conventions à l'entreprise
+
+## signature entreprise
+1. Envoyer courriel entreprise avec les conventions de leurs stagiaires:
+```
+TODO
+```
+2. Relancer jusqu'à obtention de la convention signée
+3. Placer dans autre dossier dans Teams > Supervision HXX > conventions-completes
+
+
+## Partage archivage
+
+1. Placer la convention dans le dossier de suivi pour l'étudiant
+2. Quand toutes les conventions sont complètes, envoyer un gros ZIP au directeur adjoint.
