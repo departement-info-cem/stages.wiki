@@ -7,7 +7,7 @@ Pages pour le(s) coordo(s)
 - Hiver d'avant : rencontre avec le futurs stagiaires
 - Automne : préparation des CV et dossiers
 - Automne : recherche des offres
-- Hiver : assignation stagiaires aux superviseurs
+- Hiver : [assignation stagiaires aux superviseurs](Assignation-des-stagiaires)
 - Hiver : production des conventions
 - Hiver : production des suivis
 - Hiver : planifier les retours de stage
