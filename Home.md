@@ -9,7 +9,7 @@ Pages pour le(s) coordo(s)
 - Automne : recherche des offres
 - Hiver : [assignation stagiaires aux superviseurs](Assignation-des-stagiaires)
 - Hiver : [production des conventions](production-des-conventions-de-stage)
-- Hiver : production des suivis
+- Hiver : [production des suivis](production-des-suivis)
 - Hiver : planifier les retours de stage
 
 [Coordos](Accueil)
