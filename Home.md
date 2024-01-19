@@ -4,6 +4,7 @@ Pages utiles pour les superviseurs de stage:
 - [Après le stage](Superviseur-apres-le-stage)
 
 Pages pour le(s) coordo(s)
+- [Stage trouvé par l'étudiant](autostage)
 - Hiver d'avant : rencontre avec le futurs stagiaires
 - Automne : préparation des CV et dossiers
 - Automne : recherche des offres
