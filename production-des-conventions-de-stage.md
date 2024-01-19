@@ -14,6 +14,28 @@ Cette page explique les différentes étapes pour le prof coordo.
 
 ## Envoi du formulaire
 
+Pour chaque contact en entreprise on envoie:
+```
+Bonjour et bonne année,
+ 
+Vous avez choisi un de nos étudiants pour effectuer un stage chez vous. Nous vous en remercions.
+
+Nous rédigeons actuellement les conventions de stage pour votre stagiaire d’Edouard Montpetit, voici les étapes principales :
+1.	Nous collectons l’information auprès de vous avec le formulaire suivant : 
+•	Merci de remplir le formulaire pour chaque étudiant faisant son stage chez vous
+•	Si vous avez des questions, écrivez-nous à stages-info@cegepmontpetit.ca avant de remplir le formulaire
+•	https://forms.gle/QGxfCYqHjmyNywkY8
+2.	Nous produisons un document Word avec ces informations, la convention de stage
+3.	Les représentants du collège le signe (mon directeur et moi-même)
+4.	Nous obtenons l’accord et la signature de l’étudiant
+5.	Nous vous enverrons le document avec toutes les signatures mentionnées, qu’il vous faudra alors signer à votre tour et nous retourner.
+ 
+Merci de remplir rapidement le formulaire pour que nous puissions procéder,
+ 
+Joris Deguet pour la coordination de stages
+
+```
+
 ## Collecte du CSV
 
 Une fois par semaine, aller chercher le CSV sur le compte Google des stages 
@@ -21,8 +43,10 @@ Une fois par semaine, aller chercher le CSV sur le compte Google des stages
 ## Production des conventions
 
 1. Aller chercher la dernière version clonée du repo scripts-stage
-2. Mettre à jour les 2 gabarits de convention avec ou sans salaire: mettre à jour les dates 20XX et autres logos ...
-3. Rouler le script gen-convention.py
+2. Mettre à jour les 2 gabarits de convention avec ou sans salaire: 
+  - mettre à jour les dates 20XX et autres logos ...
+  - mettre à jour la signature du Directeur adjoint et du coordo si changés
+3. Rouler le script [script convention](https://github.com/departement-info-cem/scripts-stages/blob/main/gen-convention.py)
 4. Les conventions se retrouvent alors dans le dossier `conventions`
 
 ## Signature étudiant
@@ -53,3 +77,4 @@ TODO
 
 1. Placer la convention dans le dossier de suivi pour l'étudiant
 2. Quand toutes les conventions sont complètes, envoyer un gros ZIP au directeur adjoint.
+
