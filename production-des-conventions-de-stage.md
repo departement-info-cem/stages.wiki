@@ -70,7 +70,7 @@ Quand tu nous envoies cette image, cela signifie que tu signes ta convention. No
 TITRE : Convention de stage pour signature
 Bonjour,
  
-Voici la convention de stage pour signature. Merci de nous faire parvenir un exemplaire signée pour que nous puissions la fournir à l’étudiant.
+Voici la convention de stage pour signature. Merci de nous faire parvenir un exemplaire signé pour que nous puissions la fournir à l’étudiant.
  
 Joris
 ```
