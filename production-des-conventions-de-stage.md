@@ -67,7 +67,12 @@ Quand tu nous envoies cette image, cela signifie que tu signes ta convention. No
 ## signature entreprise
 1. Envoyer courriel entreprise avec les conventions de leurs stagiaires:
 ```
-TODO
+TITRE : Convention de stage pour signature
+Bonjour,
+ 
+Voici la convention de stage pour signature. Merci de nous faire parvenir un exemplaire signée pour que nous puissions la fournir à l’étudiant.
+ 
+Joris
 ```
 2. Relancer jusqu'à obtention de la convention signée
 3. Placer dans autre dossier dans Teams > Supervision HXX > conventions-completes
