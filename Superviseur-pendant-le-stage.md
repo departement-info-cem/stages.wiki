@@ -20,6 +20,17 @@ Le superviseur doit contacter par téléphone / Teams le superviseur en entrepri
 
 Il doit remplir la partie correspondante dans le fichier de suivi.
 
+# Evaluation par l'entreprise
+
+Chaque milieu de stage doit compléter une évaluation de la performance du stagiaire aux alentours des 3/4 du stage.
+1. le prof superviseur doit envoyer le fichier Excel au superviseur en entreprise. Il a un fichier par étudiant dans le dossier (Teams > SupervisionHXX > Onglet Fichiers > Evaluations entreprise)
+2. le prof doit s'assurer de faire le suivi pour obtenir l'évaluation complétée avant la fin du stage
+3. lors de la visite de stage, s'assurer avec le superviseur que 
+  - l'évaluation a été complétée et la récupérer
+  - l'évaluation a été discutée avec le stagiaire
+4. Le prof doit placer l'évaluation complétée dans le dossier (Teams > SupervisionHXX > Onglet Fichiers > Evaluations entreprise) en lieu et place du fichier de départ
+5. Le prof doit récupérer la note (ligne caché dans le document Excel) et la reporter dans LEA
+
 # Visite de stage
 
 Pendant la semaine 8 ou 9, le superviseur doit visiter le stagiaire en entreprise:
