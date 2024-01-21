@@ -5,9 +5,9 @@ Pages utiles pour les superviseurs de stage:
 
 Pages pour le(s) coordo(s)
 - [Stage trouvé par l'étudiant](autostage)
-- Hiver d'avant : rencontre avec le futurs stagiaires
-- Automne : préparation des CV et dossiers
-- Automne : recherche des offres
+- Avant l'été : [rencontre avec le futurs stagiaires](Rencontre-deuxième-années)
+- Automne : [préparation des CV et dossiers](Préparation-dossiers)
+- Automne : [recherche offres](Recherche-des-offres)
 - Hiver : [assignation stagiaires aux superviseurs](Assignation-des-stagiaires)
 - Hiver : [production des conventions](production-des-conventions-de-stage)
 - Hiver : [production des suivis](production-des-suivis)
