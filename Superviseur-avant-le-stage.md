@@ -32,6 +32,24 @@ Les coordos vont vous avertir que les dossiers de suivi sont prêts, vous serez 
 On vous demande de valider avec vos stagiaires qu'ils ont toutes les informations pour leur premier jour et tout ce qu'il faut pour communiquer avec vous.
 **NOUS VOUS RECOMMANDONS FORTEMENT DE METTRE DES RAPPELS DANS VOTRE CALENDRIER A LA BONNE DATE**
 
+Exemple de MIO:
+```
+Bonjour *Prénom*,
+
+Je suis l'enseignant responsable de superviser ton stage chez *entreprise*. Ton stage commence dans 2 semaines, il faudrait donc que tu écrives à ton contact dans l'entreprise pour savoir comment va s'organiser le premier jour de ton stage:
+- Est-ce que tu dois te présenter en personne? Si oui à quelle adresse?
+- Si c'est à distance, as-tu une invitation à la rencontre (Teams, Zoom etc)?
+- A quelle heure tu commences?
+- Quel matériel tu vas utiliser? Si c'est fourni par l'entreprise, comment tu vas l'obtenir (livré, aller le chercher)?
+
+C'est une bonne idée que tu les contactes directement. Par contre, si tu as de la difficulté à obtenir une réponse (mettons que tu n'as pas de réponse après 3-4 jours), je t'aiderais à prendre contact.
+
+N'hésite pas si tu as des questions,
+
+*MonPrenom*
+
+```
+
 
 # Une semaine avant le début du stage J-7
 
