@@ -207,25 +207,3 @@ Pour une entrevue en présence, il me faudra XX minutes pour me rendre.
 ```
 
 
-
-# Hiver du stage
-
-## Préparation des dossiers de suivi de stages
-
-1. Préparation des dossiers avec le [script dossiers](https://github.com/departement-info-cem/scripts-stages/blob/main/gen-folder.py)
-2. On les dépose dans le bon dossier sur Teams
-3. On partage avec l'étudiant. Tous les profs ont accès à tous les dossiers de suivi, c'est plus simple et ça facilite les éventuels remplacements.
-4. Dans chaque dossier, on déposera la convention de stage signée pour que le superviseur y ait accès.
-
-
-
-
-
-## Planification / calendrier - retour de stages
-1. Déterminer la date pour le retour de stage. Généralement on prend la journée de l'EUL/EC en mai et envoyer une ivnitation Outlook au département. Tout les profs sont bienvenues, les superviseurs doivent être là.
-2. Réserver les locaux pour le retour de stage. Généralement on sépare prog de réseau.
-+ Compter le nombre d'étudiants + le nombre de profs
-+ Écrire à reservation.locaux@cegepmontpetit.ca | org.scolaire@cegepmontpetit.ca ou utiliser un billet DISTI pour réserver le MOEBIUS. On essaie d'alterner à chaque année qui a le MOEBIUS entre prog et réseau.
-+ Locaux possibles (TBD----- MOEBIUS / B125 / D0601 / )
-+ Faire le plan de cours
-
