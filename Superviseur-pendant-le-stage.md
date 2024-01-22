@@ -13,7 +13,7 @@ J indique le premier jour de stage. La date peut dépendre selon l'entreprise
 - [ ] J'ai obtenu l'évaluation entreprise complétée **(entre la semaine 6 et 10)**
 - [ ] J'ai la confirmation que l'évaluation a été discutée avec le stagiaire **(entre la semaine 6 et 10)**
 - [ ] La visite de stage a été planifiée **(semaine 7-8)** 
-- [ ] J'ai effectuée la visite de stage **(semaine 8 9 ou 10)**
+- [ ] J'ai effectué la visite de stage **(semaine 8 9 ou 10)**
 - [ ] J'ai fixé une date de remise du rapport **(avant le dernier jour de stage)**
 - [ ] J'ai obtenu, corrigé le rapport (avant fin mai)
 - [ ] J'ai retranscrit toutes les notes dans LEA (avant la date de remise des notes)
