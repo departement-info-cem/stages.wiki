@@ -1,3 +1,4 @@
+**IMPORTANT** si vous rencontrez une situation compliquée pendant un stage, communiquez avec le comité de cours dans le canal Supervision HXX. N'improvisez pas une réponse ou une solution.
 
 # Liste de vérification
 - [ ] J'ai planifié un jour et une heure pour le suivi hebdomadaire (15 minutes par stagiaire)
