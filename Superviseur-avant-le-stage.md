@@ -1,6 +1,7 @@
 Cette page explique les étapes pour un superviseur avant le premier jour de stage. Vous pouvez l'imprimer la page 1 une fois par stagiaire pour vous assurer d'avoir un suivi des tâches effectuées (en cochant la check-list).
 
 # Liste de vérification
+- [ ] Je connais le premier jour de stage de chaque étudiant et je l'ai mis à mon calendrier
 - [ ] J'ai accès au Teams de Supervision pour la session (avec coordo de stages)
 - [ ] J'ai accès à Lea pour mes stagiaires (à vérifier avec coordo de département)
 - [ ] J'ai mis un rappel dans mon Outlook pour le courriel de J-14
