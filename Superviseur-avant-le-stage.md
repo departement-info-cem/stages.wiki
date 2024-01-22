@@ -3,6 +3,8 @@ Cette page explique les étapes pour un superviseur avant le premier jour de sta
 # Liste de vérification
 - [ ] Je connais le premier jour de stage de chaque étudiant et je l'ai mis à mon calendrier
 - [ ] J'ai accès au Teams de Supervision pour la session (avec coordo de stages)
+- [ ] J'ai partagé le dossier de suivi avec mon stagiaire
+- [ ] J'ai vérifié le dossier de suivi (informations, présence de la convention etc.)
 - [ ] J'ai accès à Lea pour mes stagiaires (à vérifier avec coordo de département)
 - [ ] J'ai mis un rappel dans mon Outlook pour le courriel de J-14
 - [ ] J'ai un rappel dans Outlook pour le courriel de J-7
@@ -55,5 +57,19 @@ N'hésite pas si tu as des questions,
 
 Le superviseur doit s'assurer que le stagiaire a réussi à avoir les informations de l'entreprise. Si ce n'est pas le cas, le superviseur doit prendre contact avec l'entreprise. Par courriel ou par téléphone mais s'assurer qu'on sait comment se passe le premier jour de stage.
 **NOUS VOUS RECOMMANDONS FORTEMENT DE METTRE DES RAPPELS DANS VOTRE CALENDRIER A LA BONNE DATE**
+
+Exemple de MIO:
+```
+Bonjour *Prénom*,
+
+Ton stage commence dans 7 jours. A ce stade, tu devrais avoir les informations pour le premier jour. Merci de me le confirmer par réponse à ce message. Si ce n'est pas le cas, écris-moi et je vais chercher à les contacter par courriel ou par téléphone.
+
+J'ai également partagé ton dossier de suivi avec toi, merci de me confirmer que tu y as bien accès.
+
+N'hésite pas si tu as des questions,
+
+*MonPrenom*
+
+```
 
 
