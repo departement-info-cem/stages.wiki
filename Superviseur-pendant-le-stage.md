@@ -1,3 +1,19 @@
+
+# Liste de vérification
+- [ ] J'ai planifié un jour et une heure pour le suivi hebdomadaire (15 minutes par stagiaire)
+- [ ] J'ai envoyé un message le jour 1 au stagiaire
+- [ ] J'ai fait un suivi avec l'entreprise sur l'installation entre J+7 et J+14
+- [ ] J'ai obtenu l'évaluation entreprise complétée
+- [ ] J'ai l'auto-évaluation de l'étudiant complétée
+- [ ] J'ai mis un rappel Outlook pour les retours de stages et bloqué la rencontre dans mon calendrier
+- [ ] Je sais à combien d'heures des retours je dois assister
+- [ ] J'ai effectuée la visite de stage 
+- [ ] J'ai la confirmation que l'évaluation a été discutée avec le stagiaire
+- [ ] J'ai obtenu, corrigé le rapport
+- [ ] J'ai retranscrit toutes les notes dans LEA
+
+Lire la suite pour les explications de chaque tâche
+
 # Premier jour
 
 Le superviseur doit prendre contact avec le stagiaire pour 
@@ -55,3 +71,5 @@ Chaque étudiant doit faire une présentation de 5 minutes pendant une rencontre
 - est invité à aller manger et boire avec nos finissants après (optionnel)
 
 # Rapport de stage
+
+Se mettre d'accord avec vos stagiaires pour la remise du rapport de stage (dans le dossier de suivi). Une fois la correction effectuée, partager une rétroaction avec l'étudiant et remettre la note dans LEA
