@@ -1,4 +1,4 @@
-Cette page explique les étapes pour un superviseur avant le premier jour de stage. Vous pouvez l'imprimer une fois par stagiaire pour vous assurer d'avoir un suivi des tâches effectuées.
+Cette page explique les étapes pour un superviseur avant le premier jour de stage. Vous pouvez l'imprimer la page 1 une fois par stagiaire pour vous assurer d'avoir un suivi des tâches effectuées (en cochant la check-list).
 
 # Liste de vérification
 - [ ] J'ai accès au Teams de Supervision pour la session (avec coordo de stages)
