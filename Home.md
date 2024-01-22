@@ -11,7 +11,7 @@ Pages pour le(s) coordo(s)
 - Hiver : [assignation stagiaires aux superviseurs](Assignation-des-stagiaires)
 - Hiver : [production des conventions](production-des-conventions-de-stage)
 - Hiver : [production des suivis](production-des-suivis)
-- Hiver : planifier les retours de stage
+- Hiver : [planifier retours de stage](retours-stages)
 
 [Coordos](Accueil)
 
