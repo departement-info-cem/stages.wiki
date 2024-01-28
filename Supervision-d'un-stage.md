@@ -126,3 +126,5 @@ Comme cette note arrivera après la date de remise finale, vous devrez mettre un
 Comme toutes ces dates vont tomber en dehors des périodes classiques et que c'est un peu à contre-temps, je vous conseille fortement de mettre des rappels dans votre calendrier pour ne pas oublier une étape. 
 [Hier 06 h 39] Deguet Joris
 Aussi n'hésitez pas si vous avez des questions.
+
+#Supervision des stages DEC-BAC avec UdeS
