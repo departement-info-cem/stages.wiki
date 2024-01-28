@@ -114,14 +114,14 @@ Une note est assigné à l'étudiant, le professeur devra inscrire la note dans 
 (...à réviser et adapter...)
 [Hier 06 h 38] Deguet Joris
 Vous noterez que le stage ne commencent pas le 4 mars mais le 22 avril et il finit pendant qu'on est en vacances donc:
-Je vous conseille de mettre la date dans votre calendrier pour ne pas rater le début de ce stage décalé
-Il faudra adapter les dates de votre supervision en conséquences (voir les explications)
-Vous devrez faire les appels de suivi jusqu'à la mi-juin ce qui devrait couvrir les 7 premières semaines du stage
-Il faudra dont faire le départ en stage, l'appel entreprise de semaine 2, l'auto-évaluation, l'évaluation entreprise et la visite de stage.
-Il n'y aura pas le retour de stage (mais on pourra les inviter au souper qui suit)
-Les 3 dernières semaines n'ont pas à avoir d'appels (ce sera sur la période de vacances). Vous pouvez les faire sur une base volontaire mais ce n'est absolument pas obligatoire.
-Il faudra organiser la remise du remise avec votre stagiaire. Je vous suggère de lui demander une remise une semane après la fin du stage (vers le 19 juillet)
-Vous pourrez corriger le rapport de stage à la rentrée en aout pour compléter l'évaluation. (Rappel outlook autour du 15 aout)
+- Je vous conseille de mettre la date dans votre calendrier pour ne pas rater le début de ce stage décalé
+- Il faudra adapter les dates de votre supervision en conséquences (voir les explications)
+- Vous devrez faire les appels de suivi jusqu'à la mi-juin ce qui devrait couvrir les 7 premières semaines du stage
+- Il faudra dont faire le départ en stage, l'appel entreprise de semaine 2, l'auto-évaluation, l'évaluation entreprise et la visite de stage.
+- Il n'y aura pas le retour de stage (mais on pourra les inviter au souper qui suit)
+- Les 3 dernières semaines n'ont pas à avoir d'appels (ce sera sur la période de vacances). Vous pouvez les faire sur une base volontaire mais ce n'est absolument pas obligatoire.
+- Il faudra organiser la remise du remise avec votre stagiaire. Je vous suggère de lui demander une remise une semane après la fin du stage (vers le 19 juillet)
+- Vous pourrez corriger le rapport de stage à la rentrée en aout pour compléter l'évaluation. (Rappel outlook autour du 15 aout)
 Comme cette note arrivera après la date de remise finale, vous devrez mettre un incomplet temporaire puis faire une demande de révision de note au retour en aout 2024.
 Comme toutes ces dates vont tomber en dehors des périodes classiques et que c'est un peu à contre-temps, je vous conseille fortement de mettre des rappels dans votre calendrier pour ne pas oublier une étape. 
 [Hier 06 h 39] Deguet Joris
