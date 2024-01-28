@@ -127,4 +127,4 @@ Comme toutes ces dates vont tomber en dehors des périodes classiques et que c'e
 [Hier 06 h 39] Deguet Joris
 Aussi n'hésitez pas si vous avez des questions.
 
-#Supervision des stages DEC-BAC avec UdeS
+# Supervision des stages DEC-BAC avec UdeS
