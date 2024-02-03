@@ -1,24 +1,25 @@
-**IMPORTANT** si vous rencontrez une situation compliquée pendant un stage, communiquez avec le comité de cours dans le canal Supervision HXX. N'improvisez pas une réponse ou une solution.
+**IMPORTANT** si vous rencontrez une situation compliquée pendant un stage, communiquez avec le comité de cours dans le canal Supervision HXX de l'équipe Teams nommée **PR-Stages_Techniques_Informatique**. N'improvisez pas une réponse ou une solution.
 
-J indique le premier jour de stage. La date peut dépendre selon l'entreprise
+J'indique le premier jour de stage. La date peut dépendre selon l'entreprise.
+Une description de chaque tâche se trouve en-dessous de cette check-list.
 
 # Liste de vérification
-- [ ] J'ai mis un rappel Outlook pour les retours de stages et bloqué la rencontre dans mon calendrier
-- [ ] Je sais à combien d'heures des retours je dois assister
-- [ ] J'ai planifié un jour et une heure pour le suivi hebdomadaire (15 minutes par stagiaire)
+En tant que prof-superviseur:
+- [ ] J'ai réservé dans mon calendrier la date de retour de stages
+- [ ] Je sais combien d'heures de présence je dois assister à la journée de retour de stage
+- [ ] J'ai planifié un jour et une heure pour mon/mes suivi(s) hebdomadaire(s) (15 minutes par stagiaire)
 - [ ] J'ai envoyé un message le jour 1 au stagiaire
 - [ ] J'ai fait un suivi avec l'entreprise sur l'installation **(entre J+7 et J+14)**
 - [ ] J'ai l'auto-évaluation de l'étudiant complétée **(aux alentours de la semaine 4 du stage)**
 - [ ] J'ai envoyé l'évaluation entreprise **(vers la semaine 6)**
 - [ ] J'ai obtenu l'évaluation entreprise complétée **(entre la semaine 6 et 10)**
-- [ ] J'ai la confirmation que l'évaluation a été discutée avec le stagiaire **(entre la semaine 6 et 10)**
-- [ ] La visite de stage a été planifiée **(semaine 7-8)** 
-- [ ] J'ai effectué la visite de stage **(semaine 8 9 ou 10)**
-- [ ] J'ai fixé une date de remise du rapport **(avant le dernier jour de stage)**
+- [ ] J'ai la confirmation que l'évaluation entreprise a été discutée entre le stagiaire et l'entreprise **(entre la semaine 6 et 10)**
+- [ ] J'ai planifié ma/mes visites de stage **(semaine 7-8)** 
+- [ ] J'ai effectué ma/mes visites de stage **(semaine 8 9 ou 10)**
+- [ ] J'ai fixé une date de remise du rapport avec mes stagiaires **(avant le dernier jour de stage)**
 - [ ] J'ai obtenu, corrigé le rapport (avant fin mai)
-- [ ] J'ai retranscrit toutes les notes dans LEA (avant la date de remise des notes)
+- [ ] J'ai retranscrit les notes de mes stagiaires dans LEA (avant la date de remise des notes)
 
-Lire la suite pour les explications de chaque tâche
 
 # Premier jour
 
