@@ -1,4 +1,4 @@
-Ceci est la page d'accueil pour les profs s'occupant des stages ou pour les professeurs souhaitant s'y impliquer.
+Ceci est la page d'accueil pour les coordo s'occupant des stages ou pour les professeurs souhaitant s'y impliquer.
 
 Le but est de regrouper les informations importantes sur les tâches à réaliser.
 
