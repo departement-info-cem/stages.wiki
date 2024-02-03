@@ -25,58 +25,71 @@ En tant que prof-superviseur:
 
 Le superviseur doit prendre contact avec le stagiaire pour 
 - lui souhaiter une bonne première journée
-- lui indiquer les dispos du profs pour planifier l'appel hebdomadaire
+- lui indiquer les dispos du profs pour planifier l'appel hebdomadaire (il est aussi possible d'utiliser Microsoft Booking)
 - lui indiquer comment le contacter pendant la semaine si nécessaire
 
 ```
-Exemple TODO
+Allô **Étudiant**,
+Tu débute ton stage cette semaine. À chaque semaine, toi et moi ferons un appel Teams de 15 minutes pour faire un suivi de ton stage et passer à travers tes notes de suivi (voir fichier Excel dans ton dossier de stage). Nous devons donc planifier une plage horaire que nous utiliserons pour faire le suivi tout au long de ton stage. 
+
+Voici mes disponibilités : 
+- dispo 1
+- dispo 2
+
+Reviens-moi avec une disponibilité qui te conviens. 
+
+En terminant, pendant ton stage, tu peux toujours me rejoindre via Teams par écrit ou encore par un appel.
+Je te souhaite un bon stage!
+**NomProf**
 ```
 
 # Appel hebdomadaire et fichier de suivi
 Chaque semaine, le superviseur doit avoir un appel de 15 minutes avec chacun de ses stagiaires
-- le stagiaire doit préparer le fichier avant l'appel
+- le stagiaire doit préparer le fichier Excel de suivi avant l'appel. Le fichier se situe dans son dossier de stage, il est donc important que le prof-superviseur ai partagé le dossier de stage avec l'étudiant en lui donnant les droits de modifications au contenu du dossier.
 - pendant l'appel le superviseur discute et indique sa mention dans le fichier
-- le fichier de suivi indique les sujets additionnels qui doivent être discutés réglés pendant l'appel
+- le fichier de suivi indique les sujets additionnels qui doivent être discutés/réglés pendant l'appel
 
-# Appel de suivi en fin de semaines 2 J+14
-Le superviseur doit contacter par téléphone / Teams le superviseur en entreprise pour valider la bonne installation.
+# Appel de suivi en fin de semaines 2 (**J+14**)
+Le superviseur doit contacter par téléphone / Teams le superviseur en entreprise pour valider la bonne installation du stagiaire.
 
-Il doit remplir la partie correspondante dans le fichier de suivi.
+Il doit remplir la partie correspondante dans le fichier Excel de suivi.
 
-# Evaluation par l'entreprise
+# Évaluation par l'entreprise (vers semaine 6)
 
 Chaque milieu de stage doit compléter une évaluation de la performance du stagiaire aux alentours des 3/4 du stage.
-1. le prof superviseur doit envoyer le fichier Excel au superviseur en entreprise. Il a un fichier par étudiant dans le dossier (Teams > SupervisionHXX > Onglet Fichiers > Evaluations entreprise)
+1. le prof superviseur doit envoyer le fichier Excel d'évaluation au superviseur en entreprise. Il y a un fichier par étudiant dans le dossier (Teams > SupervisionHXX > Onglet Fichiers > Evaluations entreprise)
 2. le prof doit s'assurer de faire le suivi pour obtenir l'évaluation complétée avant la fin du stage
 3. lors de la visite de stage, s'assurer avec le superviseur que 
   - l'évaluation a été complétée et la récupérer
-  - l'évaluation a été discutée avec le stagiaire
-4. Le prof doit placer l'évaluation complétée dans le dossier (Teams > SupervisionHXX > Onglet Fichiers > Evaluations entreprise) en lieu et place du fichier de départ
-5. Le prof doit récupérer la note (ligne caché dans le document Excel) et la reporter dans LEA
+  - l'évaluation a été discutée entre l'entreprise et le stagiaire
+4. Le prof doit placer le fichier d'évaluation complété dans le dossier (Teams > SupervisionHXX > Onglet Fichiers > Evaluations entreprise) en lieu et place du fichier de départ
+5. Le prof doit récupérer la note (ligne cachée dans le document Excel) et la reporter dans LEA
 
-# Visite de stage
+# Visite de stage (semaine 8 ou 9)
 
-Pendant la semaine 8 ou 9, le superviseur doit visiter le stagiaire en entreprise:
-- si le stage est principalement à distance, la rencontre peut être en visio
+Le superviseur doit visiter le stagiaire en entreprise:
+- si le stage est principalement à distance, la rencontre peut être en visio (ex. Teams)
 - si le stage est principalement sur place, le prof se déplace sur le site du stage
 - une partie est sur la discussion avec le superviseur en entreprise:
   - savoir si l'étudiant a eu une évaluation
   - savoir si cette évaluation a été discutée avec le stagiaire
   - savoir si l'entreprise pense prendre des stagiaires l'an prochain
   - savoir si l'entreprise a des suggestions sur le programme d'études
-- une partie où le stagiaire présente ce qu'il a produit pendant son stage (voir le fichier de suivi pour l'évaluation)
+- une partie où le stagiaire présente ce qu'il a produit pendant son stage (voir le fichier de suivi hebdo pour l'évaluation)
 
-# Retour de stage
+# Retour de stage (**mi-mai**)
 
-Chaque étudiant doit faire une présentation de 5 minutes pendant une rencontre qui a lieu au collège. Le superviseur:
-- doit assister à la présentation de chacun de ses stagiaires et évaluer (voir fichier de suivi)
-- doit assister au minimum 
-  - pendant 1 heure pour un stagiaire
-  - pendant 2 heures pour 2
-  - pendant 3 heures pour 3
-  - ou toute la rencontre si le nombre d'heures dépasse
-- est invité à aller manger et boire avec nos finissants après (optionnel)
+Chaque étudiant doit faire une présentation de maximum 5 minutes pendant une rencontre qui a lieu au collège. 
+Le superviseur doit :
+- assister à la présentation de chacun de ses stagiaires et évaluer (voir fichier hebdo de suivi)
+- être présent à la rencontre, au minimum 
+  - pendant 1 heure  s'il supervise un seul stagiaire
+  - pendant 2 heures s'il supervise deux stagiaires
+  - pendant 3 heures s'il supervise trois stagiaires
+  - pendant toute la rencontre si la rencontre est plus de 3 heures
+- est invité à aller manger et boire avec nos finissants après la rencontre s'il le désire (optionnel)
 
 # Rapport de stage
 
-Se mettre d'accord avec vos stagiaires pour la remise du rapport de stage (dans le dossier de suivi). Une fois la correction effectuée, partager une rétroaction avec l'étudiant et remettre la note dans LEA
+Se mettre d'accord avec vos stagiaires pour la remise du rapport de stage. Un guide sur le contenu du rapport est présent dans le dossier de stage de l'étudiant. L'étudiant doit remettre le fichier word ou pdf de son rapport dans son dossier de stage. Il est donc important de s'assurer que l'étudiant a un accès en écriture dans son dossier partagé.
+Une fois la correction effectuée, partager une rétroaction avec l'étudiant et remettre la note dans LEA avant la date limite.
