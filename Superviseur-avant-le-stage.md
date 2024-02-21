@@ -24,7 +24,7 @@ Les coordos de stages vont vous contacter pour l'assignation des stages. Il faut
 
 # Partage des dossiers de suivi
 
-Les coordos vont vous avertir que les dossiers de suivi sont prêts, vous serez sollicités pour les partager avec vos étudiants stagiaires. C'est aussi l'occasion pour prendre un premier contact avec vos étudiants.
+Les coordos vont vous avertir que les dossiers de suivi sont prêts, vous serez sollicités pour les partager avec vos étudiants stagiaires. C'est aussi l'occasion pour prendre un premier contact avec vos étudiants. [Vidéo montrant comment partager un dossier avec un étudiant](https://cegepedouardmontpetit-my.sharepoint.com/:v:/g/personal/vincent_drolet_cegepmontpetit_ca/EYj5kPsaTQFBsFUsYmydNrwBWY-1X1ydSm8IOtyjHIwHew?e=S0ygaG)
 
 # Deux semaines avant le début du stage J-14
 
