@@ -45,10 +45,10 @@ Je te souhaite un bon stage!
 
 # Appel hebdomadaire et fichier de suivi
 Chaque semaine, le superviseur doit avoir un appel de 15 minutes avec chacun de ses stagiaires
-- le stagiaire doit préparer le fichier Excel de suivi avant l'appel. Le fichier se situe dans son dossier de stage, il est donc important que le prof-superviseur ai partagé le dossier de stage avec l'étudiant en lui donnant les droits de modifications au contenu du dossier.
+- le stagiaire doit préparer le fichier Excel de suivi avant l'appel. Le fichier se situe dans son dossier de stage, il est donc important que le prof-superviseur ai partagé le dossier de stage avec l'étudiant en lui donnant les droits de modifications au contenu du dossier. Voir [comment ici](https://github.com/departement-info-cem/stages/wiki/Superviseur-avant-le-stage#partage-des-dossiers-de-suivi).
 - pendant l'appel le superviseur discute et indique sa mention dans le fichier
 - le fichier de suivi indique les sujets additionnels qui doivent être discutés/réglés pendant l'appel
-
+> Test d'une quote
 # Appel de suivi en fin de semaines 2 (**J+14**)
 Le superviseur doit contacter par téléphone / Teams le superviseur en entreprise pour valider la bonne installation du stagiaire.
 
