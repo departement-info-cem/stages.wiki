@@ -54,6 +54,16 @@ Le superviseur doit contacter par téléphone / Teams le superviseur en entrepri
 
 Il doit remplir la partie correspondante dans le fichier Excel de suivi.
 
+> Bonjour M/Mme XYZ,`
+>
+> Notre étudiant [Nom étudiant] débute son stage dans votre équipe en ce moment. Je serai l'enseignant responsable pendant son stage. Vous pouvez donc communiquer avec moi si vous avez toutes questions.
+>
+> J'aimerais prendre un 15 minutes avec vous afin de vérifier si tout va bien et faire un premier contact. Je suggère de faire l'appel via Teams.
+>
+> Voici mes disponibilités pour la semaine prochaine, pourriez-vous m'indiquer si un moment vous est aussi possible parmi celles-ci :
+> - dispo 1
+> - dispo 2...
+
 # Évaluation par l'entreprise (vers semaine 6)
 
 Chaque milieu de stage doit compléter une évaluation de la performance du stagiaire aux alentours des 3/4 du stage.
