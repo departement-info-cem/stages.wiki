@@ -60,7 +60,7 @@ Il doit remplir la partie correspondante dans le fichier Excel de suivi.
 >
 > J'aimerais prendre un 15 minutes avec vous afin de vérifier si tout va bien et faire un premier contact. Je suggère de faire l'appel via Teams.
 >
-> Voici mes disponibilités pour la semaine prochaine, pourriez-vous m'indiquer si un moment vous est aussi possible parmi celles-ci :
+> Voici mes disponibilités, pourriez-vous m'indiquer si un moment vous est aussi possible parmi celles-ci :
 > - dispo 1
 > - dispo 2...
 
