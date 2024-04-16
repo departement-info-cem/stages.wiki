@@ -75,6 +75,18 @@ Chaque milieu de stage doit compléter une évaluation de la performance du stag
 4. Le prof doit placer le fichier d'évaluation complété dans le dossier (Teams > SupervisionHXX > Onglet Fichiers > Evaluations entreprise) en lieu et place du fichier de départ
 5. Le prof doit récupérer la note (ligne cachée dans le document Excel) et la reporter dans LEA
 
+> Bonjour M. [ABC],
+>
+> Dans le cadre du stage de [nom_étudiant], pourriez-vous svp compléter le fichier d'évaluation ci-joint et me le retourner.
+>
+> Dans une optique d'apprentissage, nous demandons que vous preniez un peu de temps avec [nom_étudiant] pour lui faire une rétroaction sur son stage et son travail. Le fichier peut être un bon point de départ pour la discussion, mais le moment et le format vous appartient.
+>
+> Finalement, pourriez-vous m'indiquer une période où vous seriez disponible pour [un appel Teams d'environ 15 minutes ||| une visite sur place] afin de faire un retour sur le stage et où les deux points précédents auront été complétés.
+>
+> Voici mes disponibilités :
+> ...
+
+
 # Visite de stage (semaine 8 ou 9)
 
 Le superviseur doit visiter le stagiaire en entreprise:
