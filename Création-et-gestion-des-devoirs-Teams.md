@@ -13,5 +13,4 @@
 - [ ] S'assurer de publier le devoir dans le bon canal
 - [ ] Dans la description, inscrire : 
 > Si vous êtes intéressé par cette offre de stage (voir la descriptioin dans le fichier HTML), déposez votre CV dans ce devoir. **Déposez 1 seul fichier PDF ou Word**. 
-![Screenshot](/assets/devoirEcheance.png)
-
+![Screenshot](https://raw.githubusercontent.com/departement-info-cem/stages/535da5fb050f752235e67135d55cd567cf81c048)
