@@ -8,9 +8,9 @@
 # Création du devoir Teams
 - [ ] 1 offre de stage = 1 devoir Teams
 - [ ] Nom du devoir Teams = le ID et le nom de l'entreprise (ex. R-H24-01 - Ville de St-Hyacinthe)
-- [ ] Il doit y avoir le ID en premier. Le ID doit être unique. Pour chaque devoir, un dossier est créé dans le SharePoint de l'équipe.
-- [ ] Ajuster la date d'échéance du devoir. 
+- [ ] Il doit y avoir le ID en premier. Le ID doit être unique. (Pour chaque devoir, un dossier est automatiquement créé dans le SharePoint de l'équipe quand l'étudiant dépose un fichier dans le devoir.)
 - [ ] S'assurer de publier le devoir dans le bon canal
 - [ ] Dans la description, inscrire : 
 > Si vous êtes intéressé par cette offre de stage (voir la descriptioin dans le fichier HTML), déposez votre CV dans ce devoir. **Déposez 1 seul fichier PDF ou Word**. 
+- [ ] Ajuster la date d'échéance du devoir. 
 ![Screenshot](https://raw.githubusercontent.com/departement-info-cem/stages/535da5fb050f752235e67135d55cd567cf81c048/assets/devoirEcheance.png)
