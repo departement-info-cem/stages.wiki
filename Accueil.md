@@ -127,6 +127,22 @@ Courriel pour envoyer les candidatures:
 - envoi depuis la boite stages-info 
 ```
 Bonjour,
+
+Voici les étudiants qui ont manifesté leur intérêt envers un stage  en informatique dans votre entreprise.
+
+Vous trouverez leur CV en pièce jointe. Nous vous invitons à contacter directement les candidats que vous désirez rencontrer en entrevue afin de planifier celle-ci avec eux.
+
+Nous vous rappelons également que les étudiants candidatent dans plusieurs entreprises. Il se peut donc qu’un étudiant attende le résultat d’une autre entrevue pour accepter un stage.
+ 
+Merci de nous tenir informer de vos démarches (entrevues, sélection, etc.) tout au long du processus !
+
+S'il y a quoi que ce soit, n'hésitez pas à nous contacter !
+
+Vincent
+```
+
+```
+Bonjour,
                                                                                                                                                              
 Les étudiants ont fait leurs choix et voici les dossiers des candidats.
  
