@@ -2,7 +2,7 @@ Cette page explique les étapes pour un superviseur avant le premier jour de sta
 
 # Liste de vérification
 - [ ] Je connais le premier jour de stage (jour J) de chaque étudiant que je supervise et je l'ai mis à mon calendrier
-- [ ] J'ai accès au canal de supervision dans l'équipe Teams **PR-Stages_Techniques_Informatique** pour la session (voir avec coordo de stages pour les accès)
+- [ ] J'ai accès au canal de supervision dans l'équipe Teams pour la session (voir avec coordo de stages pour les accès)
 - [ ] J'ai partagé le dossier de suivi avec mon stagiaire
 - [ ] J'ai vérifié le dossier de suivi (informations, présence de la convention etc.)
 - [ ] J'ai accès à Lea pour mes stagiaires (à vérifier avec coordo de département)
@@ -14,11 +14,14 @@ Lire la suite pour plus de détails sur chaque point.
 
 # Après la tâche
 
-Suite à la tâche, les coordos de stages ajoutent les profs-superviseurs de stage dans un canal privé de l'équipe Teams **PR-Stages_Techniques_Informatique**, on s'attend à une participation de tous au comité de stages :
+Suite à la tâche, les coordos de stages ajoutent les profs-superviseurs de stage dans un canal privé de l'équipe Teams des stages, on s'attend à une participation de tous au comité de stages :
 - par exemple si les coordos ont une question sur l'admissibilité d'un stage
 - pour se prononcer sur des changements de fonctionnement pour les stages
 
-# Début janvier
+On n'utilise PAS les équipes de Teaméo pour la gestion des stages. En cas de doute, voir un coordo de stage.
+![](https://github.com/departement-info-cem/stages/blob/main/assets/EquioesTeameo.png?raw=true)
+
+# Début janvier (pour le DEC)
 
 Les coordos de stages vont vous contacter pour l'assignation des stages. Il faut donc que vous soyez disponibles pour répondre aux messages pendant le mois de janvier avant les cours.
 
@@ -27,12 +30,13 @@ Les coordos de stages vont vous contacter pour l'assignation des stages. Il faut
 Les coordos vont vous avertir que les dossiers de suivi sont prêts, vous serez sollicités pour les partager avec vos étudiants stagiaires. C'est aussi l'occasion pour prendre un premier contact avec vos étudiants.
 *  [Vidéo montrant comment partager un dossier avec un étudiant](https://cegepedouardmontpetit-my.sharepoint.com/:v:/g/personal/vincent_drolet_cegepmontpetit_ca/EYj5kPsaTQFBsFUsYmydNrwBWY-1X1ydSm8IOtyjHIwHew?e=S0ygaG)
 * [Comment ajouter son nom dans la colonne "Superviseur" du dossier de suivi](https://cegepedouardmontpetit-my.sharepoint.com/:u:/g/personal/vincent_drolet_cegepmontpetit_ca/EdeXtXz54TFOvWW4Fjribg0B_UI5dkkD5JhdGK6lnEdS_w?e=wwlO5l)
+
 # Deux semaines avant le début du stage J-14
 
 On vous demande de valider avec vos stagiaires qu'ils ont toutes les informations pour leur premier jour et tout ce qu'il faut pour communiquer avec vous.
 **NOUS VOUS RECOMMANDONS FORTEMENT DE METTRE DES RAPPELS DANS VOTRE CALENDRIER A LA BONNE DATE**
 
-Exemple de MIO:
+Exemple de MIO/Teams :
 ```
 Bonjour *Étudiant*,
 
@@ -56,7 +60,7 @@ N'hésite pas si tu as des questions,
 Le prof-superviseur doit s'assurer que le stagiaire a réussi à avoir les informations de l'entreprise. Si ce n'est pas le cas, le superviseur doit prendre contact avec l'entreprise. Par courriel ou par téléphone mais s'assurer qu'on sait comment se passe le premier jour de stage.
 **NOUS VOUS RECOMMANDONS FORTEMENT DE METTRE DES RAPPELS DANS VOTRE CALENDRIER A LA BONNE DATE**
 
-Exemple de MIO:
+Exemple de MIO / Teams:
 ```
 Bonjour *Étudiant*,
 
