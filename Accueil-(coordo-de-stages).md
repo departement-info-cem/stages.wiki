@@ -1,6 +1,16 @@
 Ceci est la page d'accueil pour les coordo s'occupant des stages ou pour les professeurs souhaitant s'y impliquer.
 
 Le but est de regrouper les informations importantes sur les tâches à réaliser.
+Pages utilies pour coordo :
+- [Stage trouvé par l'étudiant](autostage)
+- Avant l'été : [rencontre avec le futurs stagiaires](Rencontre-deuxième-années)
+- Automne : [préparation des CV et dossiers](Préparation-dossiers)
+- Automne : [recherche offres](Recherche-des-offres)
+- Hiver : [assignation stagiaires aux superviseurs](Assignation-des-stagiaires)
+- Hiver : [production des conventions](production-des-conventions-de-stage)
+- Hiver : [production des suivis](production-des-suivis)
+- Hiver : [planifier retours de stage](retours-stages)
+
 
 # Tâches permanentes
 
