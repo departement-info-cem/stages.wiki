@@ -7,4 +7,4 @@ Pages utiles pour les **profs-superviseurs** de stage:
 - [Pendant le stage](Superviseur-pendant-le-stage)
 - [Après le stage](Superviseur-apres-le-stage)
 
-[Superviseurs](https://github.com/departement-info-cem/stages/wiki/Supervision-d'un-stage)
+[Superviseurs (ancien](https://github.com/departement-info-cem/stages/wiki/Supervision-d'un-stage)
