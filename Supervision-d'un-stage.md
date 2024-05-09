@@ -1,4 +1,7 @@
-Le but de cette page est de servir de référence pour les tâches à réaliser pour la supervision d'un stage
+
+**Ancienne page pour archive. Consulter le**
+ https://github.com/departement-info-cem/stages/wiki
+
 
 # Répartition des stagiaires (Janvier)
 
