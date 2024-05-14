@@ -246,9 +246,11 @@ Quand un stagiaire a compléter son stage, les entreprises peuvent demander une 
 - On ne met pas les N.A.S dans les documents, c'est à l'entreprise de les mettre manuscrit si elle le souhaite pour ses dossiers fiscaux
 - Programme (#11) = 420.B0 => prog | 420.BB => réseau
 6. Signer le document en dernier et s'assurer qu'il devient en mode "non éditable"
+
 ```
 Bonjour, 
-Voici Attestation de participation à un stage de formation admissible (Revenu Québec). En tant qu'enseignant, nous n'avons pas accès au NAS de nos étudiants, vous pourrez donc fournir manuellement les N.A.S si ceux-ci sont requis lors de votre déclaration fiscale.
+Voici Attestation de participation à un stage de formation admissible (Revenu Québec).
+En tant qu'enseignant, nous n'avons pas accès au NAS de nos étudiants, vous pourrez donc fournir manuellement les N.A.S si ceux-ci sont requis lors de votre déclaration fiscale.
 
 N'hésitez pas s'il y a quoi que ce soit,
 Vincent
