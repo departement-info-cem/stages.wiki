@@ -232,4 +232,27 @@ vendredi 20                    ....
 Pour une entrevue en présence, il me faudra XX minutes pour me rendre.
 ```
 
+## Compléter les formulaires de subventions pour les entreprises
+Quand un stagiaire a compléter son stage, les entreprises peuvent demander une confirmation pour avoir droit à une subvention/crédit d'impôt.
+
+### Attestation de participation à un stage de formation admissible (Revenu Québec)
+
+1. Utiliser le modèle dans le dossier des coordos
+2. Compléter la section "Nom de la société et l'adresse" (on laisse le NEQ et les autres trucs à compléter par l'entreprise)
+3. Section "3 - Superviseur", on entre le nom du superviseur (il est soit dans la convention de stage, ou dans le fichier de suivi de l'étudiant)
+4. On ne met pas les N.A.S dans les documents, c'est à l'entreprise de les mettre manuscrit si elle le souhaite pour ses dossiers fiscaux
+5. Section "Renseignement sur les stagiaires" 
+- On considère que la supervision d'un stagiaire requiert 7h par semaines
+- On ne met pas les N.A.S dans les documents, c'est à l'entreprise de les mettre manuscrit si elle le souhaite pour ses dossiers fiscaux
+- Programme (#11) = 420.B0 => prog | 420.BB => réseau
+6. Signer le document en dernier et s'assurer qu'il devient en mode "non éditable"
+```
+Bonjour, 
+Voici Attestation de participation à un stage de formation admissible (Revenu Québec). En tant qu'enseignant, nous n'avons pas accès au NAS de nos étudiants, vous pourrez donc fournir manuellement les N.A.S si ceux-ci sont requis lors de votre déclaration fiscale.
+
+N'hésitez pas s'il y a quoi que ce soit,
+Vincent
+```
+
+
 
