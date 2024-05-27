@@ -1,23 +1,23 @@
-**IMPORTANT** si vous rencontrez une situation compliquée pendant un stage, communiquez avec le comité de cours dans le canal Supervision HXX de l'équipe Teams nommée **PR-Stages_Techniques_Informatique**. N'improvisez pas une réponse ou une solution.
+**IMPORTANT** si vous rencontrez une situation compliquée pendant un stage, communiquez avec le comité de cours dans le canal de Supervision de l'équipe Teams. N'improvisez pas une réponse ou une solution.
 
 J'indique le premier jour de stage. La date peut dépendre selon l'entreprise.
 Une description de chaque tâche se trouve en-dessous de cette check-list.
 
 # Liste de vérification
 En tant que prof-superviseur:
-- [ ] J'ai réservé dans mon calendrier la date de retour de stages
-- [ ] Je sais combien d'heures de présence je dois assister à la journée de retour de stage
-- [ ] J'ai planifié un jour et une heure pour mon/mes suivi(s) hebdomadaire(s) (15 minutes par stagiaire)
+- [ ] J'ai réservé dans mon calendrier la date de retour de stages (pour les superviseurs au DEC seulement, ne s'applique pas aux AEC)
+- [ ] Je sais combien d'heures de présence je dois assister à la journée de retour de stage (pour les superviseurs au DEC seulement, ne s'applique pas aux AEC)
+- [ ] J'ai planifié un jour et une heure pour mon/mes suivi(s) hebdomadaire(s) avec mon/mes étudiants (15 minutes par stagiaire)
 - [ ] J'ai envoyé un message le jour 1 au stagiaire
-- [ ] J'ai fait un suivi avec l'entreprise sur l'installation **(entre J+7 et J+14)**
+- [ ] J'ai fait un suivi avec l'entreprise sur l'installation et l'environnement de travail **(entre J+7 et J+14)**
 - [ ] J'ai l'auto-évaluation de l'étudiant complétée **(aux alentours de la semaine 4 du stage)**
 - [ ] J'ai envoyé l'évaluation entreprise **(vers la semaine 6)**
 - [ ] J'ai obtenu l'évaluation entreprise complétée **(entre la semaine 6 et 10)**
 - [ ] J'ai la confirmation que l'évaluation entreprise a été discutée entre le stagiaire et l'entreprise **(entre la semaine 6 et 10)**
 - [ ] J'ai planifié ma/mes visites de stage **(semaine 7-8)** 
-- [ ] J'ai effectué ma/mes visites de stage **(semaine 8 9 ou 10)**
+- [ ] J'ai effectué ma/mes visites de stage **(semaine 8, 9 ou 10)**
 - [ ] J'ai fixé une date de remise du rapport avec mes stagiaires **(avant le dernier jour de stage)**
-- [ ] J'ai obtenu, corrigé le rapport (avant fin mai)
+- [ ] J'ai obtenu, corrigé le rapport de stage (avant fin mai)
 - [ ] J'ai retranscrit les notes de mes stagiaires dans LEA (avant la date de remise des notes)
 
 
@@ -44,7 +44,7 @@ Je te souhaite un bon stage!
 ```
 
 # Appel hebdomadaire et fichier de suivi
-Chaque semaine, le superviseur doit avoir un appel de 15 minutes avec chacun de ses stagiaires
+Chaque semaine, le superviseur doit faire un appel de 15 minutes avec **chacun** de ses stagiaires.
 - le stagiaire doit préparer le fichier Excel de suivi avant l'appel. Le fichier se situe dans son dossier de stage, il est donc important que le prof-superviseur ai partagé le dossier de stage avec l'étudiant en lui donnant les droits de modifications au contenu du dossier. Voir [comment ici](https://github.com/departement-info-cem/stages/wiki/Superviseur-avant-le-stage#partage-des-dossiers-de-suivi).
 - pendant l'appel le superviseur discute et indique sa mention dans le fichier
 - le fichier de suivi indique les sujets additionnels qui doivent être discutés/réglés pendant l'appel
@@ -67,13 +67,13 @@ Il doit remplir la partie correspondante dans le fichier Excel de suivi.
 # Évaluation par l'entreprise (vers semaine 6)
 
 Chaque milieu de stage doit compléter une évaluation de la performance du stagiaire aux alentours des 3/4 du stage.
-1. le prof superviseur doit envoyer le fichier Excel d'évaluation au superviseur en entreprise. Il y a un fichier par étudiant dans le dossier (Teams > SupervisionHXX > Onglet Fichiers > Evaluations entreprise)
+1. le prof superviseur doit envoyer le fichier Excel d'évaluation au superviseur en entreprise. Il y a un fichier par étudiant dans le dossier (Teams > Supervision > Onglet Fichiers > Evaluations entreprise)
 2. le prof doit s'assurer de faire le suivi pour obtenir l'évaluation complétée avant la fin du stage
 3. lors de la visite de stage, s'assurer avec le superviseur que 
   - l'évaluation a été complétée et la récupérer
   - l'évaluation a été discutée entre l'entreprise et le stagiaire
-4. Le prof doit placer le fichier d'évaluation complété dans le dossier (Teams > SupervisionHXX > Onglet Fichiers > Evaluations entreprise) en lieu et place du fichier de départ
-5. Le prof doit récupérer la note (ligne cachée dans le document Excel) et la reporter dans LEA
+4. Le prof doit placer le fichier d'évaluation complété dans le dossier (Teams > Supervision > Onglet Fichiers > Evaluations entreprise) en lieu et place du fichier de départ
+5. Le prof doit récupérer la note (ligne cachée #34 dans le document Excel) et la reporter dans LEA
 
 > Bonjour M. [ABC],
 >
@@ -91,7 +91,7 @@ Chaque milieu de stage doit compléter une évaluation de la performance du stag
 
 Le superviseur doit visiter le stagiaire en entreprise:
 - si le stage est principalement à distance, la rencontre peut être en visio (ex. Teams)
-- si le stage est principalement sur place, le prof se déplace sur le site du stage
+- si le stage est principalement sur place, le prof se déplace sur le site du stage (pour le DEC seulement)
 - une partie est sur la discussion avec le superviseur en entreprise:
   - savoir si l'étudiant a eu une évaluation
   - savoir si cette évaluation a été discutée avec le stagiaire
@@ -102,7 +102,7 @@ Le superviseur doit visiter le stagiaire en entreprise:
 # Retour de stage (**mi-mai**)
 
 Chaque étudiant doit faire une présentation de maximum 5 minutes pendant une rencontre qui a lieu au collège. 
-Le superviseur doit :
+Le superviseur **au DEC** doit :
 - assister à la présentation de chacun de ses stagiaires et évaluer (voir fichier hebdo de suivi)
 - être présent à la rencontre, au minimum 
   - pendant 1 heure  s'il supervise un seul stagiaire
