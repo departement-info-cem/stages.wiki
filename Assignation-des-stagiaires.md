@@ -27,3 +27,9 @@ Il y aura une autre réunion pour expliquer le processus de suivi en février.
 - répondre aux questions, collecter le prochain choix
 - mettre à jour le fichier
 - écrire au suivant dans la liste
+
+
+# Points pour l'AEC
+- On assigne les étudiants par blocs en fonction des priorités et choix de tâche (à confirmer par résolution)
+- Aucune garantie que les étudiants aient un stage. Pas de stage = charge de cours annulée = pas de $ pour la supervision
+- La date de début et de fin de stage est rarement celle annoncée.
