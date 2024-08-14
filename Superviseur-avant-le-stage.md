@@ -29,7 +29,7 @@ Les coordos de stages vont vous contacter pour l'assignation des stages. Il faut
 
 Les coordos vont vous avertir que les dossiers de suivi sont prêts, vous serez sollicités pour les partager avec vos étudiants stagiaires. C'est aussi l'occasion pour prendre un premier contact avec vos étudiants.
 
-[Vidéo montrant comment partager un dossier avec un étudiant](https://cegepedouardmontpetit-my.sharepoint.com/:v:/g/personal/vincent_drolet_cegepmontpetit_ca/EYj5kPsaTQFBsFUsYmydNrwBWY-1X1ydSm8IOtyjHIwHew?e=S0ygaG)
+[Vidéo montrant comment partager un dossier avec un étudiant](https://cegepedouardmontpetit-my.sharepoint.com/:v:/g/personal/vincent_drolet_cegepmontpetit_ca/EYj5kPsaTQFBsFUsYmydNrwBdGptjc8yYjJf5ozbPZ_T0g)
 
 ## Comment ajouter son nom dans la colonne "Superviseur" du dossier de suivi dans teams
 ![](https://github.com/departement-info-cem/stages/blob/main/assets/Sup_1.png)
