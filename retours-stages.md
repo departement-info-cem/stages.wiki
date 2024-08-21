@@ -4,7 +4,7 @@
 1. Déterminer la date pour le retour de stage. Généralement on prend la journée de l'EUL/EC en mai et envoyer une ivnitation Outlook au département. Tout les profs sont bienvenues, les superviseurs doivent être là.
 2. Réserver les locaux pour le retour de stage. Généralement on sépare prog de réseau.
 + Compter le nombre d'étudiants + le nombre de profs
-+ Écrire à **org.scolaire@cegepmontpetit.ca** (ou encore à reservation.locaux@cegepmontpetit.ca des fois ils ont d'autres locaux de libres) : 
++ Écrire à **org.scolaire@cegepmontpetit.ca** et à  **reservation.locaux@cegepmontpetit.ca** :
 ```
 Bonjour,
 Dans le cadre du cours 420-6GF-EM, nous aurions besoin de : 
@@ -13,5 +13,9 @@ Dans le cadre du cours 420-6GF-EM, nous aurions besoin de :
 Ces 2 locaux seraient pour toute la journée du **15 mai 2024**. Pourriez-vous m'indiquer si cela est possible svp puisque le 15 mai sera la journée EUL/EC. Nous pouvons êtres dans un local de classe standard avec pupitres, tant qu'il y au un projeteur.
 ```
 
-+ Il y a aussi la possibilité de réserver l'espace MOEBIUS via un Synapse. Exemples de locaux pouvant êtres utilisés: D0601, B125, C250, A49
-+ Faire l'horaire des présentations
++ Il y a aussi la possibilité de réserver l'espace MOEBIUS (places pour 48 personnes) via un Synapse
++ Le C-30 aussi (petit théâtre A.-Lassonde), beaucoup de places. Via synapse DISTI
++ Possibilité de réserver le B105 via Synapse (Ressource matérielles), capacité 70 personnes ok
++ Autres possibilités : D0601, B125, C250, A49
+
+3. Faire l'horaire des présentations
