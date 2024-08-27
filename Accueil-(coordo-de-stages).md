@@ -128,7 +128,25 @@ Pas d'offre de stage =  pas de visite (mais les inviter à la foire aux stages p
 2. Faire un synapse aux DRM pour que les entreprises puissent ne pas avoir à payer le stationnement pendant leur visite
 3. Envoyer le courriel aux entreprises
 
-Courriel pour entreprises : 
+Courriels pour entreprises : 
+
+```
+Bonjour!
+
+On est content de voir que vous offrez une opportunité de stage à nos étudiants!
+
+À Édouard-Montpetit, on offre aux entreprises qui le souhaite, de venir présenter leur stage (en présence ou à distance) directement à nos étudiants. C'est une occasion de montrer qui est l'entreprise et en quoi consisterait le stage, en formule "crash course", soit en 15 minutes.
+
+On met à votre disposition un ordinateur et un projecteur si vous voulez présenter un PowerPoint (ou autre).
+
+Cette année nous avons des blocs disponibles pour les présentations les 11 et 25 septembre.
+
+Il suffit d'inscrire le nom de votre entreprise et votre courriel dans une des plages horaires ici  pour y participer : https://docs.google.com/spreadsheets/d/16w9l1kH-9nXkD7R-pfy1zUXKE4LYTgLo4dYrXAijL2A/edit?usp=sharing
+
+N'hésitez pas si vous avez des questions!
+Vincent
+```
+******
 ```
 Bonjour!
 
