@@ -160,7 +160,7 @@ Si vous venez en présence au cégep :
 Lieu: Local D0620 (dans le corridor entre le poste de la Sécurité et le Théâtre de la Ville/Pratt & Whitney)
 Accès: Je vous joins une carte pour faciliter l'accès. Il y a des chantiers de constructions en ce moment au cégep, donc le plus facile pour se stationner est via l'entrée au 180 rue Gentilly. Celle-ci vous permettra d'entrer par le guichet automatique Desjardins. Dirigez-vous ensuite droit devant, puis prenez le premier corridor à droite (vers l'aile D). Au bout complètement, à droite, vous trouverez le corridor des salles de classe informatique, le local D0620 sur votre droite.
 Stationnement: En spécifiant le nom de votre entreprise, vous ne devriez pas avoir à débourser de stationnement. Je joins une preuve que vous pourrez montrer à la guérite s'il y a un problème.
-Une fois au cegep, si vous avez besoin d'aide, n'hésitez pas à me contacter au 514-577-2145.
+Une fois au cegep, si vous avez besoin d'aide, n'hésitez pas à me contacter au 514-xxxx.
 Ce serait apprécié si vous pouviez nous envoyer votre présentation PowerPoint avant la rencontre (si vous en avez une), ce qui facilitera la projection de la présentation sur nos appareils.
  
 
