@@ -121,7 +121,44 @@ Merci,
 
 ```
 
-## Début octobre
+## Début mi-septembre -- Visites d'entreprises en 5L4
+On invite les entreprises qui ont fait une offre de stage officielle à venir présenter leur offre aux étudiants en 5L4.
+Pas d'offre de stage =  pas de visite (mais les inviter à la foire aux stages par contre, c'est ouvert à tous)
+1. Coordonner les dates avec 5L4, on souhaite que les visites soient avant la rencontre du top 3 des étudiants
+2. Faire un synapse aux DRM pour que les entreprises puissent ne pas avoir à payer le stationnement pendant leur visite
+3. Envoyer le courriel aux entreprises
+
+Courriel pour entreprises : 
+```
+Bonjour!
+
+Je constate que vous avez inscrit votre entreprise pour venir rencontrer nos finissants de techniques informatique en réseau/TI le jeudi 21 septembre ([horaire](https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Furldefense.proofpoint.com%2Fv2%2Furl%3Fu%3Dhttps-3A__docs.google.com_spreadsheets_d_1rd9f-2DCF9i8Atpr2C10YX4v9TLxrE2FZ22TNAM-5FLBSZU_edit-23gid-3D0%26d%3DDwMFAw%26c%3DeuGZstcaTDllvimEN8b7jXrwqOf-v5A_CdpgnVfiiMM%26r%3DsaItT46D9XiuK-uW7EleGw%26m%3DtM1tdpCFRnoPPAknhv4igvwtwWtpWMWrOdHGenUItie_ElosFexSF0ezWt5iNLTb%26s%3DV2oQtvxEI1w3swIU5APBQJzyo9iLl7DsTkJHdECAlyY%26e%3D&data=05%7C01%7Cvincent.drolet%40cegepmontpetit.ca%7C8506fb0cfd48413dcaad08dbb93242c0%7C5667713eccf54f0db7ec3f835f82237f%7C0%7C0%7C638307398019260504%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=d8qPtNUKbMnuNY3Kxu7TBFolHHxSMkbuljwY6ceHT0Y%3D&reserved=0)) afin de leur présenter votre offre de stage/compagnie pour nos stages qui se dérouleront du 4 mars au 10 mai 2024.
+
+ 
+
+Pour que tout roule bien le jour J : 
+
+Si vous venez en présence au cégep :
+Lieu: Local D0620 (dans le corridor entre le poste de la Sécurité et le Théâtre de la Ville/Pratt & Whitney)
+Accès: Je vous joins une carte pour faciliter l'accès. Il y a des chantiers de constructions en ce moment au cégep, donc le plus facile pour se stationner est via l'entrée au 180 rue Gentilly. Celle-ci vous permettra d'entrer par le guichet automatique Desjardins. Dirigez-vous ensuite droit devant, puis prenez le premier corridor à droite (vers l'aile D). Au bout complètement, à droite, vous trouverez le corridor des salles de classe informatique, le local D0620 sur votre droite.
+Stationnement: En spécifiant le nom de votre entreprise, vous ne devriez pas avoir à débourser de stationnement. Je joins une preuve que vous pourrez montrer à la guérite s'il y a un problème.
+Une fois au cegep, si vous avez besoin d'aide, n'hésitez pas à me contacter au 514-577-2145.
+Ce serait apprécié si vous pouviez nous envoyer votre présentation PowerPoint avant la rencontre (si vous en avez une), ce qui facilitera la projection de la présentation sur nos appareils.
+ 
+
+Si vous désirez présenter à distance, svp me le signifier. Je vous enverrai le lien vers la rencontre Teams. Une caméra sera en classe pour les étudiants, et nous projetterons votre caméra/écran sur le tableau pour que la classe puisse vous voir/voir votre présentation.
+Notez que nous vous avons réservé 15 minutes pour la présentation. Puisque nous sommes sur un horaire serré, c'est malheureusement tout le temps que nous aurons.
+
+Si vous avez des questions concernant cet événement, n'hésitez pas à me contacter!
+
+Vincent
+ 
+
+Plan:
+
+Stationnement :
+```
+## Début octobre (top 3)
 
 1. RENCONTRE des top 3. 
   - On explique aux étudiants que 20 candidats sur une offre c'est 19 déçus. 
