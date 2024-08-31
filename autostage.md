@@ -7,19 +7,22 @@ Si un étudiant mentionne qu'il s'est trouvé un stage:
 ```
 TITRE: Possibilité de stage pour PRENOM NOM
 COURRIEL:
-Bonjour M. XXX,
- 
-Je vous contacte concernant un stage potentiel en informatique pour YYY. Nous avons besoin de valider quelques informations pour confirmer que le stage est admissible dans le cadre de notre programme :
-* Une description rapide du mandat / tâches que YYY réalisera dans le stage
-* Votre accord pour les dates de stage qui vont du 4 mars 2024 au 10 mai 2024 (au minimum)
-* Est-ce qu’il sera supervisé par un employé qualifié en informatique (formation ou expérience de travail)?
-* Est-ce que votre entreprise possède un bureau physique dans le grand Montréal?
+
+Bonjour,
+
+Je vous contacte concernant un stage potentiel en informatique pour l'étudiant cité en objet. Nous avons besoin de valider quelques informations pour confirmer que le stage est admissible dans le cadre de notre programme en informatique.
+
+En répondant à ce courriel pouvez-vous svp nous fournir :
+
+1. Une description rapide du mandat / tâches que l'étudiant réalisera dans le stage
+2. Votre accord pour les dates de stage qui vont du 10 mars au 16 mai 2025 (au minimum), et que le stage est à temps plein pendant cette période ?
+3. Est-ce qu’il sera supervisé par un employé qualifié en informatique (fournir grossièrement la formation ou expérience de travail de cet employé) ?
+4. Est-ce que votre entreprise possède un bureau physique dans le grand Montréal?
  
 Merci d’avance pour vos réponses,
- 
-Joris Deguet
- 
+Vincent Drolet
 ```
+
 3. On note "auto stage potentiel" dans le fichier des étudiants
 4. Relance toutes les semaines jusqu'à réponse
 4. Quand on obtient les réponses:
