@@ -10,7 +10,7 @@ COURRIEL:
 
 Bonjour,
 
-L'étudiant en objet nous a mentionné qu'il aurait la possibilité de faire son stage en informatique au sein de votre entreprise. Je vous contacte car nous avons besoin de valider quelques informations pour confirmer que le stage est admissible dans le cadre de notre programme d'études.
+L'étudiant en objet nous a mentionné qu'il a la possibilité de faire son stage en informatique au sein de votre entreprise. Je vous contacte car nous avons besoin de valider quelques informations pour confirmer que le stage est admissible dans le cadre de notre programme d'études.
 
 En répondant à ce courriel pouvez-vous svp nous fournir :
 
