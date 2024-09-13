@@ -1,3 +1,6 @@
+# Nouvelle procédure pour réserver des locaux depuis automne 2024
+Voir section "Réservation d'un local pour un cours au régulier" sur https://cegepedouardmontpetit.sharepoint.com/sites/INTRANET/DE/SDP/Informations%20gnrales/R%C3%A9servation%20de%20local%20et%20salles%20de%20classes.aspx
+
 
 # Planification / calendrier - retour de stages
 
