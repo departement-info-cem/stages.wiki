@@ -21,5 +21,12 @@ Processus :
 - [ ] S'assurer de publier le devoir dans le bon canal
 - [ ] Dans la description, inscrire : 
 > Si vous êtes intéressé par cette offre de stage (voir la descriptioin dans le fichier HTML), déposez votre CV dans ce devoir. **Déposez 1 seul fichier PDF ou Word**. 
+
+>La description de ce stage est disponible dans le fichier .html dans le canal Stages. Utilise le ID unique dans le titre de ce devoir (ex. P-xxx ou R-yyy) comme identifiant de stage.
+Dépose 1 seul fichier PDF ou Word.
+Je veux postuler sur ce stage => dépose ton CV/Lettre dans ce devoir et retourne le devoir avant l’échéance. Dépose 1 seul fichier PDF ou Word. (fusionne ton document en 1 PDF unique si tu en as plusieurs : https://www.adobe.com/ca/acrobat/online/merge-pdf.html)
+Je ne veux pas postuler sur ce stage => Ne fait rien. (le devoir disparaitra automatiquement à l'échéance). Pas besoin de le retourner, ne fait juste rien avec ce devoir.
+
+
 - [ ] Ajuster la date d'échéance du devoir. 
 ![Screenshot](https://raw.githubusercontent.com/departement-info-cem/stages/535da5fb050f752235e67135d55cd567cf81c048/assets/devoirEcheance.png)
