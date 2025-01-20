@@ -1,5 +1,35 @@
 Toujours mettre la dernière rencontre en haut de la pile
 
+# 20 janvier 2025
+Général
+- VINCE Valider liste d'étudiants H25 en stage prog et accès aux groupes-cours
+- VINCE Plan de cours
+
+
+Convention
+- PO Rencontre assignation superviseur prof-étudiant
+  - VINCE fichier info entreprise-étudiant -- info adresse + télétravail
+- DONE Obtenir signature directeur adjoint
+- VINCE Ajustement du script pour DEC et AEC pour convention
+- PO Production des conventions
+  - Collecte info entreprise
+  - Signature étudiant
+  - Signature entreprise
+  - envoi zip final à la direction
+
+Dossier de stages
+- VINCE Canal Supervision H25 dans Teams (et accès aux profs-superviseurs)
+- VINCE Modifications gabarait rapport de stage suite aux commentaires de Maude
+- VINCE production des dossiers de stage dans le Teams
+- VINCE envoi message aux prof-superviseur pour partage des dossier de stage avec leur étudiant
+- À VOIR Rencontre avec profs pour explications du rôle de supervision (ou vidéo)
+
+Projet-étendu prog
+- PO et VINCE En parler aux étudiants, quand ?
+  - Les étudiants peuvent se trouver un stage 3 jours avant le début du projet-étendu
+  - TDB le quand
+- PO locaux, logistique, projet, sprints, etc.
+
 # 3 novembre 2023
 
 Plan de match pour le mois de novembre des coordos.
