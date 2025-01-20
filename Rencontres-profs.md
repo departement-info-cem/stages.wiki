@@ -4,6 +4,7 @@ Toujours mettre la dernière rencontre en haut de la pile
 Général
 - VINCE Valider liste d'étudiants H25 en stage prog et accès aux groupes-cours
 - VINCE Plan de cours
+- VINCE Faire grille de correction stages dans LÉA + upload plan de cours
 
 
 Convention
