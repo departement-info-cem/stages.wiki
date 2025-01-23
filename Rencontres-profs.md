@@ -2,16 +2,16 @@ Toujours mettre la dernière rencontre en haut de la pile
 
 # 20 janvier 2025
 Général
-- VINCE Valider liste d'étudiants H25 en stage prog et accès aux groupes-cours
-- VINCE Plan de cours
-- VINCE Faire grille de correction stages dans LÉA + upload plan de cours
+- **done** VINCE/PO Valider liste d'étudiants H25 en stage prog et accès aux groupes-cours
+- **done** VINCE Plan de cours
+- **done** VINCE Faire grille de correction stages dans LÉA + upload plan de cours
 
 
 Convention
 - PO Rencontre assignation superviseur prof-étudiant
-  - VINCE fichier info entreprise-étudiant -- info adresse + télétravail
-- DONE Obtenir signature directeur adjoint
-- VINCE Ajustement du script pour DEC et AEC pour convention
+  - **done** VINCE fichier info entreprise-étudiant -- info adresse + télétravail
+- **done** PO Obtenir signature directeur adjoint
+- **done** VINCE Ajustement du script pour DEC et AEC pour convention
 - PO Production des conventions
   - Collecte info entreprise
   - Signature étudiant
