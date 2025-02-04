@@ -19,11 +19,11 @@ Convention
   - envoi zip final à la direction
 
 Dossier de stages
-- VINCE Canal Supervision H25 dans Teams (et accès aux profs-superviseurs)
-- VINCE Modifications gabarait rapport de stage suite aux commentaires de Maude
-- VINCE production des dossiers de stage dans le Teams
+- **done** VINCE Canal Supervision H25 dans Teams (et accès aux profs-superviseurs)
+- **done** VINCE Modifications gabarait rapport de stage suite aux commentaires de Maude
+- **done** PO production des dossiers de stage dans le Teams
 - VINCE envoi message aux prof-superviseur pour partage des dossier de stage avec leur étudiant
-- À VOIR Rencontre avec profs pour explications du rôle de supervision (ou vidéo)
+- **done** Rencontre avec profs pour explications du rôle de supervision (ou vidéo)
 
 Projet-étendu prog
 - PO et VINCE En parler aux étudiants, quand ?
