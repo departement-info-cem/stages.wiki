@@ -18,8 +18,9 @@ Je vais suivre les règles existantes :
 •	On choisit par ordre d’ancienneté.
 •	Chaque prof choisit une entreprise et obtient tous les stagiaires de cette entreprise
 •	Si on prof choisit une entreprise avec 3 stagiaires, cela occupe aussi ses choix au tour 2 puis 3, il ne choisira donc plus avant le tour 4.
+•	Un prof peut "réserver" les stagiaires pour les entreprises qu'il a trouvé lui-même s'il le désire avant le début de l'assignation. Il faut le mentionner avant qu'on commence.
 
-Je vais vous écrire sur Teams en vous envoyant l’état de la répartition. Vous pourrez ensuite poser des questions et faire votre choix suivant. Si je n’ai aucun retour après 48h, je sauterai votre tour. 
+Je vais vous écrire sur Teams en vous envoyant l’état de la répartition. Vous pourrez ensuite poser des questions et faire votre choix suivant. Si je n’ai aucun retour après 24h, je sauterai votre tour. 
 
 Il y aura une autre réunion pour expliquer le processus de suivi en février.
 ```
