@@ -5,6 +5,7 @@ Pages utilies pour coordo :
 - [Stage trouvé par l'étudiant](autostage)
 - Avant l'été : [rencontre avec le futurs stagiaires](Rencontre-deuxième-années)
 - Automne : [préparation des CV et dossiers](Préparation-dossiers)
+- Automne : Foire aux stages / Visites des entreprises en Profession informatique
 - Automne : [recherche offres](Recherche-des-offres)
 - Hiver : [assignation stagiaires aux superviseurs](Assignation-des-stagiaires)
 - Hiver : [production des conventions](production-des-conventions-de-stage)
