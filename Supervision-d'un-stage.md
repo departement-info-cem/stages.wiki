@@ -95,24 +95,6 @@ Dans le cas d'un problème de harcèlement ou d'agressions sexuelles, il faudra 
 
 La visite de stage doit se passer en fin de stage, si possible la semaine 8 9 ou 10.
 
-
-# Retour de stages
-
-Nous organisons tous les ans une demi-journée où tous les stagiaires viennent 
-- conclure leur formation
-- présenter rapidement leur stage en 5 minutes en se concentrant sur un ou plusieurs faits saillants, ce qui était drôle ou intéressant
-
-Nous en profitons souvent pour aller souper avec les finissants pour les profs qui le souhaitent.
-
-La présence du superviseur est requise pour la présentation des étudiants qu'il supervise. Nous vous encourageons à rester pour montrer l'intérêt que nous portons au stages. Le minimum suivant est requis:
-- Un prof avec un stagiaire doit assister à une période d’une heure pendant les retours 
-- Un prof avec 2 stagiaires doit assister à 2 heures 
-- Un prof avec 3 stagiaires ou plus doit assister à 3 heures 
-- Etc. jusqu'à assister à la rencontre au complet
-
-Une note est assigné à l'étudiant, le professeur devra inscrire la note dans le fichier de suivi avec ses commentaires et la reporter dans LEA.
-
-
 # Cas particulier, stage tardif ou pas de stage
 (...à réviser et adapter...)
 [Hier 06 h 38] Deguet Joris
