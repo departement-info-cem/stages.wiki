@@ -19,6 +19,15 @@ Ces 2 locaux seraient pour toute la journée du **15 mai 2024**. Pourriez-vous m
 + Il y a aussi la possibilité de réserver l'espace MOEBIUS (places pour 48 personnes) via un Synapse
 + Le C-30 aussi (petit théâtre A.-Lassonde), beaucoup de places. Via synapse DISTI
 + Possibilité de réserver le B105 via Synapse (Ressource matérielles), capacité 70 personnes ok
-+ Autres possibilités : D0601, B125, C250, A49
++ Autres possibilités : D0601, B125, C250, A49, D0712
 
 3. Faire l'horaire des présentations
+Voici la logique que j'ai appliquée lors de la construction de l'horaire :
++ Regrouper les entreprises par blocs (pour permettre les présentations de groupe sur une base volontaire)
++ 1 prof qui supervise réseau et prog ne doit pas être double-booké à la même heure (Sébastien Derrumière)
++ Essayer de regrouper les présentations par profs lorsque possible en respectant le temps de présence pour chaque superviseur
+Présence: 1 prof doit être présent 1h par stagiaire qu'il supervise
+
+# Resto / Souper / Activité
+- Le Dooly's : salle pour 80 personnes, 60$/h, min. 3h (aussi une autre salle de dispo pour ~50 personnes)
+- La Distillerie : salle dans le fond peut accueillir 30 personnes, si on est plus, possible de réserver mais pas les vendredis
