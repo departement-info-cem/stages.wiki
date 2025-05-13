@@ -31,3 +31,4 @@ Présence: 1 prof doit être présent 1h par stagiaire qu'il supervise
 # Resto / Souper / Activité
 - Le Dooly's : salle pour 80 personnes, 60$/h, min. 3h (aussi une autre salle de dispo pour ~50 personnes)
 - La Distillerie : salle dans le fond peut accueillir 30 personnes, si on est plus, possible de réserver mais pas les vendredis
+- Autres possibilités à explorer : La Cage, Pub chez Vincent
