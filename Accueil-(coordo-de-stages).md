@@ -317,6 +317,6 @@ Les accès auxquels ont doit penser :
 - Teams canal Coordination (dec + aec)
 - Formulaire forms
 - Github du département pour scripts / wiki / page web public
-- Boite courriels stages (demande via un synapse à la disti)
+- Boite courriels stages (demande via un synapse à la disti) (accéder à la boite email des stages et vérifier que les emails sont dans le folder SENT pas du compte perso)
 - Trello stages
 
