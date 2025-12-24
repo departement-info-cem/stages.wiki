@@ -8,7 +8,7 @@ Cette page explique les étapes pour un superviseur avant le premier jour de sta
 - [ ] J'ai accès à Lea pour mes stagiaires (à vérifier avec coordo de département)
 - [ ] J'ai mis un rappel dans mon Outlook pour le courriel de J-14
 - [ ] J'ai un rappel dans Outlook pour le courriel de J-7
-
+- [ ] J'ai reçu l'invitation pour la rencontre avec les futurs stagiaires (présence facultative)
 
 Lire la suite pour plus de détails sur chaque point.
 
