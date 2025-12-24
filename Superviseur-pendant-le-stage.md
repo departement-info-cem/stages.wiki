@@ -111,7 +111,10 @@ Le superviseur **au DEC** doit :
   - pendant toute la rencontre si la rencontre est plus de 3 heures
 - est invité à aller manger et boire avec nos finissants après la rencontre s'il le désire (optionnel)
 
-# Rapport de stage
+# Rapport de stage  (Nouveautés cette année)
 
-Se mettre d'accord avec vos stagiaires pour la remise du rapport de stage. Un guide sur le contenu du rapport est présent dans le dossier de stage de l'étudiant. L'étudiant doit remettre le fichier word ou pdf de son rapport dans son dossier de stage. Il est donc important de s'assurer que l'étudiant a un accès en écriture dans son dossier partagé.
+Cette année, le rapport de stage sera rempli dans un Microsoft Form pas les étudiants. Les coordonnateurs vous transmettront une version Word des questions incluses dans le Form en lien avec le rapport de stage.  
+
+Se mettre d'accord avec vos stagiaires pour la remise du rapport de stage. 
+Le lien du Form est dans le document de suivi. 
 Une fois la correction effectuée, partager une rétroaction avec l'étudiant et remettre la note dans LEA avant la date limite.
