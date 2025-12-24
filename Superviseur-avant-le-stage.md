@@ -58,6 +58,10 @@ N'hésite pas si tu as des questions,
 *MonPrenom*
 
 ```
+# Dans les semaines avant le début du stage
+
+Le prof-superviseur peut assister à la rencontre préparatoire pour les futurs stagiaires afin de rencontrer les étudiants dont il sera le superviseur. 
+Présence facultative.
 
 
 # Une semaine avant le début du stage J-7
