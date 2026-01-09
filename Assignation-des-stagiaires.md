@@ -1,11 +1,13 @@
-# Page pour décrire l'assignation des stagiaires
+# Assignation des stagiaires
 
-- Collecter la version finale de la tâche avec les nombres de stagiaires par prof
+## Prérequis
+
+- Collecter auprès de la coordination la version finale de la tâche avec les nombres de stagiaires par prof, autour de la 2ième semaine de janvier
 - Collecter la liste des étudiants avec l'entreprise en date du 8 janvier mettons.
 
-# Processus:
+## Processus:
 
-Partir une conversation avec tous les profs de prog (pareil pour réseau) avec le processus.
+Partir une conversation avec tous les profs de chacun des 2 profilsde prog (pareil pour réseau) avec le processus.
 
 ```
 Bonjour à tous,
@@ -30,7 +32,8 @@ Il y aura une autre réunion pour expliquer le processus de suivi en février.
 - écrire au suivant dans la liste
 
 
-# Points pour l'AEC
+## Points pour l'AEC
+
 - On assigne les étudiants par blocs en fonction des priorités et choix de tâche (à confirmer par résolution)
 - Aucune garantie que les étudiants aient un stage. Pas de stage = charge de cours annulée = pas de $ pour la supervision
 - La date de début et de fin de stage est rarement celle annoncée.
