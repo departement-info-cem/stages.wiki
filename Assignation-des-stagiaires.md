@@ -18,9 +18,12 @@ Au lieu de vous convoquer tous, je vais donc vous écrire sur Teams tour à tour
 
 Je vais suivre les règles existantes :
 
-- On choisit par ordre d’ancienneté.
+- On choisit par ordre d’ancienneté, par tour. Un peu comme pour la tâche.
 - Chaque prof choisit une entreprise et obtient tous les stagiaires de cette entreprise
 - Si on prof choisit une entreprise avec 3 stagiaires, cela occupe aussi ses choix au tour 2 puis 3, il ne choisira donc plus avant le tour 4.
+- Les stagiaires en surtâche sont choisis à la fin de chaque tour
+- Un prof qui prend un étudiant sans stage est conscient que l'étudiant peut obtenir un stage qui s'effectuera à l'extérieur des dates standards, et donc, que le stage pourrait aussi se faire l'été.
+- Si le stage est en majorité présentiel, la visite de stage doit s'effectuer physiquement sur place.
 - Un prof peut "réserver" les stagiaires pour les entreprises qu'il a trouvé lui-même s'il le désire avant le début de l'assignation. Il faut le mentionner avant qu'on commence. Je laisse 24h après ce message pour permettre à un prof qui aurait trouvé des milieux de stage de me le signifier.
 
 Je vais vous écrire sur Teams en vous envoyant l’état de la répartition. Vous pourrez ensuite poser des questions et faire votre choix suivant. 
@@ -35,6 +38,7 @@ Il y aura une autre réunion pour expliquer le processus de suivi en février.
   - Nombre de stagiaires placés
   - Si le stage est en télétravail ou en présence
   - Adresse du lieu de stage le cas échéant
+  - Dates du stage si à l'extérieur du calendrier normal
 - Répondre aux questions, collecter le prochain choix
 - Mettre à jour le fichier
 - Écrire au suivant dans la liste
