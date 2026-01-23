@@ -17,19 +17,27 @@ Cette année, nous essayons de réaliser l’assignation des stages sans réunio
 Au lieu de vous convoquer tous, je vais donc vous écrire sur Teams tour à tour pour aller chercher vos choix de stagiaires.
 
 Je vais suivre les règles existantes :
-•	On choisit par ordre d’ancienneté.
-•	Chaque prof choisit une entreprise et obtient tous les stagiaires de cette entreprise
-•	Si on prof choisit une entreprise avec 3 stagiaires, cela occupe aussi ses choix au tour 2 puis 3, il ne choisira donc plus avant le tour 4.
-•	Un prof peut "réserver" les stagiaires pour les entreprises qu'il a trouvé lui-même s'il le désire avant le début de l'assignation. Il faut le mentionner avant qu'on commence.
 
-Je vais vous écrire sur Teams en vous envoyant l’état de la répartition. Vous pourrez ensuite poser des questions et faire votre choix suivant. Si je n’ai aucun retour après 24h, je sauterai votre tour. 
+- On choisit par ordre d’ancienneté.
+- Chaque prof choisit une entreprise et obtient tous les stagiaires de cette entreprise
+- Si on prof choisit une entreprise avec 3 stagiaires, cela occupe aussi ses choix au tour 2 puis 3, il ne choisira donc plus avant le tour 4.
+- Un prof peut "réserver" les stagiaires pour les entreprises qu'il a trouvé lui-même s'il le désire avant le début de l'assignation. Il faut le mentionner avant qu'on commence. Je laisse 24h après ce message pour permettre à un prof qui aurait trouvé des milieux de stage de me le signifier.
+
+Je vais vous écrire sur Teams en vous envoyant l’état de la répartition. Vous pourrez ensuite poser des questions et faire votre choix suivant. 
+
+**ATTENTION, Si je n’ai aucun retour après 24h (excluant les fins de semaine), je sauterai votre tour. Il n'y aura pas d'autre avertissement**. 
 
 Il y aura une autre réunion pour expliquer le processus de suivi en février.
 ```
 
-- répondre aux questions, collecter le prochain choix
-- mettre à jour le fichier
-- écrire au suivant dans la liste
+- Dans les choix, fournis les informations suivantes sur les milieux de stage
+  - Nom de l'entreprise
+  - Nombre de stagiaires placés
+  - Si le stage est en télétravail ou en présence
+  - Adresse du lieu de stage le cas échéant
+- Répondre aux questions, collecter le prochain choix
+- Mettre à jour le fichier
+- Écrire au suivant dans la liste
 
 
 ## Points pour l'AEC
