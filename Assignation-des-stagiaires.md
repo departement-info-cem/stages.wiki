@@ -37,7 +37,7 @@ Je vais suivre les règles existantes :
 - À chaque tour, chaque prof choisit soit **un** étudiant, soit **une** entreprise.
 - Si un prof choisit un étudiant, cela complète son tour et il pourra choisir parmi les étudiants qui seront disponibles au prochain tour.
 - Si un prof choisit une entreprise, il obtient tous les stagiaires de cette entreprise, au maximum que sa tâche le lui permet.
-- Si on prof choisit une entreprise, il saute le nombre de tours correspondant au nombre de stagiaire de l'entreprise. Par exemple, un prof qui choisit une entreprise avec 3 stagiaires, cela occupera aussi ses choix au tour 2 puis 3, le prof ne choisira donc plus avant le tour 4.
+- Si un prof choisit une entreprise, il saute le nombre de tours correspondant au nombre de stagiaire de l'entreprise. Par exemple, un prof qui choisit une entreprise avec 3 stagiaires, cela occupera aussi ses choix au tour 2 puis 3, le prof ne choisira donc plus avant le tour 4.
 - Un prof qui prend un étudiant sans stage est conscient que l'étudiant peut obtenir un stage qui s'effectuera à l'extérieur des dates standards, et donc, que le stage pourrait aussi se faire l'été.
 - Si le stage est en majorité présentiel, la visite de stage doit s'effectuer physiquement sur place.
 - Un prof peut "réserver" les stagiaires pour les entreprises qu'il a trouvé lui-même s'il le désire avant le début de l'assignation. Il faut le mentionner avant qu'on commence. Je laisse 24h après ce message pour permettre à un prof qui aurait trouvé des milieux de stage de me le signifier.
@@ -47,6 +47,10 @@ Je vais vous écrire sur Teams en vous envoyant l’état de la répartition ici
 **ATTENTION, Si je n’ai aucun retour après 24h (excluant les fins de semaine), je sauterai votre tour. Il n'y aura pas d'autre avertissement**. 
 
 Il y aura une autre réunion pour expliquer le processus de suivi en février.
+
+Si vous avez des commentaires / questions qui sont propre à votre situation, c'est préférable de m'écrire en privé pour limiter la quantité de messages dans cette conversation.
+ 
+Je vais commencer le processus d'assignation ce lundi le 27 janvier. D'ici là, vous pouvez confirmer le tableau ci-joint des stagiaires par prof trié par ordre d'ancienneté.
 ```
 
 - Dans les choix, fournir les informations suivantes sur les milieux de stage
