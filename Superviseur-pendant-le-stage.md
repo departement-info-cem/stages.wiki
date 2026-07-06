@@ -111,10 +111,11 @@ Le superviseur **au DEC** doit :
   - pendant toute la rencontre si la rencontre est plus de 3 heures
 - est invité à aller manger et boire avec nos finissants après la rencontre s'il le désire (optionnel)
 
-# Rapport de stage  (Nouveautés cette année)
+# Rapport de stage
 
-Cette année, le rapport de stage sera rempli dans un Microsoft Form pas les étudiants. Les coordonnateurs vous transmettront une version Word des questions incluses dans le Form en lien avec le rapport de stage.  
+Le rapport de stage est rempli dans un Microsoft Forms par les étudiants. Une portion du formulaire porte sur des questions d'auto-réflexion qui peuvent demander beaucoup de temps. Puisqu'il n'est pas possible de débuter le formulaire Forms sans avoir à le compléter, les coordonnateurs vous transmettront une version pdf des questions d'auto-réflexion incluses dans le Forms en lien avec le rapport de stage que vous pourrez partager aux étudiants. Ceux-ci pourront alors faire un brouillon de leur réponse dans un document Word vierge à leur rythme, puis une fois satisfait, copier/coller leur réponses dans le MS Forms avant la date limite.
 
-Se mettre d'accord avec vos stagiaires pour la remise du rapport de stage. 
-Le lien du Form est dans le document de suivi. 
+Se mettre d'accord avec vos stagiaires pour la date de remise du rapport de stage, qui doit être corrigé avant la date indiquée par la coordination. 
+Le lien du Forms est dans le document Excel de suivis hebdomadaire.
+Les coordonnateurs vous indiqueront comment accéder à la copie du rapport de stage de l'étudiant.
 Une fois la correction effectuée, partager une rétroaction avec l'étudiant et remettre la note dans LEA avant la date limite.
